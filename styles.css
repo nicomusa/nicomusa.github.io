@@ -4,21 +4,45 @@
    (Squarespace 7 — Template: Skye)
    ======================================== */
 
-/* ----- Self-hosted Webfonts (Variable, Latin) ----- */
+/* ----- Self-hosted Webfonts (statische Schnitte, Latin) ----- */
 @font-face {
     font-family: 'Jost';
     font-style: normal;
-    font-weight: 300 600;
+    font-weight: 300;
     font-display: swap;
-    src: url('jost-latin.woff2') format('woff2');
+    src: url('jost-300.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('jost-400.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('jost-600.woff2') format('woff2');
 }
 
 @font-face {
     font-family: 'Source Sans 3';
     font-style: normal;
-    font-weight: 400 600;
+    font-weight: 400;
     font-display: swap;
-    src: url('source-sans-3-latin.woff2') format('woff2');
+    src: url('source-sans-3-400.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Source Sans 3';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('source-sans-3-600.woff2') format('woff2');
 }
 
 @font-face {
@@ -26,7 +50,7 @@
     font-style: italic;
     font-weight: 400;
     font-display: swap;
-    src: url('source-sans-3-latin-italic.woff2') format('woff2');
+    src: url('source-sans-3-400i.woff2') format('woff2');
 }
 
 /* ----- CSS Custom Properties (Light Theme — default) ----- */

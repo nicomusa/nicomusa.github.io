@@ -250,13 +250,20 @@ em {
 }
 
 /* ============================================
-   THEME TOGGLE — Floating button (top right)
+   FLOATING CONTROLS — Language & Theme (top right)
    ============================================ */
-.theme-float-btn {
+.float-controls {
     position: fixed;
     top: 16px;
     right: 16px;
     z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.theme-float-btn,
+.lang-float-btn {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -267,7 +274,6 @@ em {
     border-radius: 50%;
     background: var(--bg);
     color: var(--text-muted);
-    font-size: 0;
     line-height: 1;
     cursor: pointer;
     box-shadow: 0 2px 8px var(--shadow-light);
@@ -279,13 +285,28 @@ em {
                 transform 0.15s ease;
 }
 
-.theme-float-btn:hover {
+.theme-float-btn {
+    font-size: 0;
+}
+
+.lang-float-btn {
+    font-family: 'Jost', 'Futura PT', 'Futura', 'Century Gothic', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+}
+
+.theme-float-btn:hover,
+.lang-float-btn:hover {
     box-shadow: 0 4px 16px var(--shadow-strong);
     color: var(--text);
+    text-decoration: none;
     transform: scale(1.05);
 }
 
-.theme-float-btn:active {
+.theme-float-btn:active,
+.lang-float-btn:active {
     transform: scale(0.95);
 }
 
@@ -732,11 +753,20 @@ em {
         letter-spacing: 1px;
     }
 
-    .theme-float-btn {
+    .float-controls {
         top: 10px;
         right: 10px;
+        gap: 6px;
+    }
+
+    .theme-float-btn,
+    .lang-float-btn {
         width: 36px;
         height: 36px;
+    }
+
+    .lang-float-btn {
+        font-size: 11px;
     }
 
     .theme-float-btn svg {
@@ -804,6 +834,7 @@ em {
     }
 
     .skip-link,
+    .float-controls,
     .theme-float-btn,
     #topNav,
     .footer-made {

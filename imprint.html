@@ -13,27 +13,29 @@
     <link rel="icon" sizes="32x32" href="favicon.ico">
 
     <!-- Theme + Interaktion (extern, kein Inline-JS) -->
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=3"></script>
     <title>Impressum – Nico Sebastian Musa</title>
     <link rel="canonical" href="https://nicomusa.github.io/imprint.html">
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)">
-    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
     <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
 
-    <!-- Theme Toggle (floating, outside content container) -->
-    <button id="themeToggle" class="theme-float-btn" type="button" aria-label="Farbschema wechseln" aria-pressed="false" title="Farbschema wechseln">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-        </svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-    </button>
+    <!-- Floating Controls: Theme (top right) -->
+    <div class="float-controls">
+        <button id="themeToggle" class="theme-float-btn" type="button" aria-label="Farbschema wechseln" aria-pressed="false" title="Farbschema wechseln">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+        </button>
+    </div>
 
     <div id="canvas">
 

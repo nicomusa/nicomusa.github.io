@@ -39,7 +39,10 @@
     function init() {
         // ---- Theme Toggle ----
         var btn = document.getElementById('themeToggle');
-        var labelMap = { 'light': 'Hell', 'dark': 'Dunkel' };
+        var isEn = html.getAttribute('lang') === 'en';
+        var labelMap = isEn
+            ? { 'light': 'Light', 'dark': 'Dark' }
+            : { 'light': 'Hell', 'dark': 'Dunkel' };
 
         function applyTheme(mode, persist) {
             var normalized = (mode === 'dark') ? 'dark' : 'light';
@@ -49,8 +52,14 @@
             }
             if (btn) {
                 var label = labelMap[normalized];
-                btn.setAttribute('aria-label', 'Farbschema: ' + label + ' – zum Wechseln klicken');
-                btn.setAttribute('title', 'Farbschema: ' + label);
+                var ariaText = isEn
+                    ? 'Color scheme: ' + label + ' – click to switch'
+                    : 'Farbschema: ' + label + ' – zum Wechseln klicken';
+                var titleText = isEn
+                    ? 'Color scheme: ' + label
+                    : 'Farbschema: ' + label;
+                btn.setAttribute('aria-label', ariaText);
+                btn.setAttribute('title', titleText);
                 btn.setAttribute('aria-pressed', normalized === 'dark' ? 'true' : 'false');
             }
         }

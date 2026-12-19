@@ -15,6 +15,9 @@
     <title>Nico Sebastian Musa</title>
     <meta name="description" content="Nico Sebastian Musa, M.Sc. – Psychologe und Medizinstudent (Universität Augsburg). Akademischer Werdegang, praktische Erfahrung, Publikationen und Kontakt.">
     <link rel="canonical" href="https://nicomusa.github.io/">
+    <link rel="alternate" hreflang="de" href="https://nicomusa.github.io/">
+    <link rel="alternate" hreflang="en" href="https://nicomusa.github.io/index-en.html">
+    <link rel="alternate" hreflang="x-default" href="https://nicomusa.github.io/">
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)">
 
@@ -66,23 +69,26 @@
     </script>
 
     <!-- Theme + Interaktion (extern, kein Inline-JS) -->
-    <script src="script.js?v=2"></script>
-    <link rel="stylesheet" href="styles.css?v=2">
+    <script src="script.js?v=3"></script>
+    <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body id="top">
 
     <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
 
-    <!-- Theme Toggle (floating, outside content container) -->
-    <button id="themeToggle" class="theme-float-btn" type="button" aria-label="Farbschema wechseln" aria-pressed="false" title="Farbschema wechseln">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-        </svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-    </button>
+    <!-- Floating Controls: Sprache & Theme (top right) -->
+    <div class="float-controls">
+        <a class="lang-float-btn" href="index-en.html" hreflang="en" lang="en" aria-label="Switch language to English" title="English">EN</a>
+        <button id="themeToggle" class="theme-float-btn" type="button" aria-label="Farbschema wechseln" aria-pressed="false" title="Farbschema wechseln">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+        </button>
+    </div>
 
     <!-- ============================================
          CANVAS (main wrapper)
@@ -213,8 +219,8 @@
                     <li>
                         <strong>Wissenschaftliche Hilfskraft</strong> · Forschungsdatenzentrum (Dr. Katarina Blask), ZPID, Trier<br>
                         <span class="meta">Aug. 2024 – Sep. 2026</span>
-                        <span class="academic-detail">Entwicklung eines interaktiven Dashboards für Forschungssynthesedaten zu Risiko- und Schutzfaktoren psychischer Gesundheit im Rahmen des Leibniz-Labs „<a href="https://www.leibniz-gemeinschaft.de/forschung/forschung-im-verbund/leibniz-labs/pandemic-preparedness" target="_blank" rel="noopener">Pandemic Preparedness</a>“, in Kooperation mit dem Leibniz-Institut für Resilienzforschung (LIR)</span>
-                        <span class="academic-detail">Kuration der Daten und Erstellung der Skalenhandbücher für die <a href="https://rdc-psychology.org/de/daten-nutzen/berliner-altersstudie" target="_blank" rel="noopener">Berliner Altersstudie (BASE)</a> des Max-Planck-Instituts für Bildungsforschung (MPIB)</span>
+                        <span class="academic-detail">Erstellung eines Prototyps für ein interaktives Dashboard (SynDash) für Forschungssynthesedaten zu Risiko- und Schutzfaktoren psychischer Gesundheit im Rahmen des Leibniz-Labs „<a href="https://www.leibniz-gemeinschaft.de/forschung/forschung-im-verbund/leibniz-labs/pandemic-preparedness" target="_blank" rel="noopener">Pandemic Preparedness</a>“, in Kooperation mit dem Leibniz-Institut für Resilienzforschung (LIR)</span>
+                        <span class="academic-detail">Skriptbasierte Kuration der Daten und LaTeX-basierte Erstellung der Skalenhandbücher für die <a href="https://rdc-psychology.org/de/daten-nutzen/berliner-altersstudie" target="_blank" rel="noopener">Berliner Altersstudie (BASE)</a> des Max-Planck-Instituts für Bildungsforschung (MPIB)</span>
                         <span class="academic-detail">Weiterentwicklung einer R-Shiny-App für das Präregistrierungs-Template <a href="https://apps.leibniz-psychology.org/prp-quant/" target="_blank" rel="noopener">PRP-QUANT</a> (Version 4)</span>
                     </li>
                     <li>

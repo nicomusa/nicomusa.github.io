@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <!-- Sicherheit: Content-Security-Policy (rein lokal, keine Drittanbieter) + Referrer -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" sizes="32x32" href="/favicon.ico">
+
+    <!-- Theme + Interaktion (extern, kein Inline-JS) -->
+    <script src="/script.js"></script>
+    <title>Seite nicht gefunden – Nico Sebastian Musa</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+    <!-- Theme Toggle (floating, outside content container) -->
+    <button id="themeToggle" class="theme-float-btn" type="button" aria-label="Farbschema wechseln" aria-pressed="false" title="Farbschema wechseln">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+    </button>
+
+    <div id="canvas">
+
+        <!-- Header / Navigation -->
+        <header id="header">
+            <div id="logo">
+                <div class="logo"><a href="/index.html">Nico Sebastian Musa, M.Sc.</a></div>
+            </div>
+            <div class="header-right">
+                <div id="topNav">
+                    <nav class="main-nav">
+                        <ul>
+                            <li class="page-collection"><a href="/index.html#kontakt">Kontakt</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <div class="page-divider"></div>
+
+        <main id="main-content" class="legal-content" tabindex="-1">
+            <h1>404 – Seite nicht gefunden</h1>
+            <p>Die angeforderte Adresse existiert auf dieser Website nicht oder wurde verschoben.</p>
+            <p><a href="/index.html">Zurück zur Startseite</a></p>
+        </main>
+
+        <!-- Footer -->
+        <footer id="footer">
+            <div class="footer-content">
+                <p class="copyright">© 2026 Nico Sebastian Musa – alle Rechte vorbehalten</p>
+                <div class="footer-links">
+                    <a href="/imprint.html">Impressum</a>
+                    <span class="separator">|</span>
+                    <a href="/privacy.html">Datenschutz</a>
+                </div>
+                <p class="footer-made">Made with ♥</p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>

@@ -4,24 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Sicherheit: Content-Security-Policy + Referrer -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+    <!-- Sicherheit: Content-Security-Policy (rein lokal, keine Drittanbieter) + Referrer -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" sizes="32x32" href="favicon.ico">
 
     <!-- Theme + Interaktion (extern, kein Inline-JS) -->
     <script src="script.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,0..200" />
     <title>Datenschutz – Nico Sebastian Musa</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
     <!-- Theme Toggle (floating, outside content container) -->
-    <button id="themeToggle" class="theme-float-btn" aria-label="Farbschema wechseln" title="Farbschema wechseln">
-        <span class="material-symbols-outlined">light_mode</span>
+    <button id="themeToggle" class="theme-float-btn" type="button" aria-label="Farbschema wechseln" aria-pressed="false" title="Farbschema wechseln">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
     </button>
 
     <!-- Mobile Nav (hidden on desktop) -->
@@ -36,8 +44,13 @@
     </div>
 
     <div id="mobileMenuLink">
-        <button id="mobileMenuBtn" aria-label="Menü öffnen/schließen" aria-expanded="false">
-            <span class="material-symbols-outlined menu-icon">menu</span>
+        <button id="mobileMenuBtn" type="button" aria-label="Menü öffnen/schließen" aria-expanded="false" aria-controls="mobileNav">
+            <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M3 6h18M3 12h18M3 18h18"/>
+            </svg>
+            <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
             <span class="menu-text">Menü</span>
         </button>
     </div>
@@ -63,73 +76,63 @@
         <div class="page-divider"></div>
 
         <!-- Legal Content -->
-        <div class="legal-content">
+        <main id="main-content" class="legal-content" tabindex="-1">
             <h1>Datenschutzerklärung</h1>
 
-            <p class="meta">Stand: 11.08.2026</p>
+            <p class="meta">Stand: 19.12.2026</p>
 
             <h2>1. Datenschutz auf einen Blick</h2>
 
             <h3>Allgemeine Hinweise</h3>
             <p>
-                Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können.
+                Die folgenden Hinweise geben einen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können.
             </p>
 
             <h3>Datenerfassung auf dieser Website</h3>
             <p>
-                <strong>Wer ist verantwortlich für die Datenerfassung auf dieser Website?</strong><br>
-                Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten können Sie dem Impressum dieser Website entnehmen.
+                Diese Website ist eine rein statische Seite ohne Formulare, Tracking, Analyse- oder Marketing-Werkzeuge. Es werden keine Cookies gesetzt. Alle Schriftarten (<em>Jost</em>, <em>Source Sans 3</em>) und Symbole werden lokal von dieser Website ausgeliefert; eine Verbindung zu Google Fonts oder anderen externen Schrift- und Icon-Diensten findet nicht statt.
             </p>
             <p>
-                <strong>Wie werden Ihre Daten erfasst?</strong><br>
-                Diese Website ist eine rein statische Seite ohne Tracking. Es werden keine Cookies gesetzt, keine Analyse- oder Marketing-Tools eingesetzt und kein Nutzungsverhalten ausgewertet. Beim Aufruf der Website verarbeitet lediglich der Hosting-Anbieter technisch notwendige Daten (insbesondere Ihre IP-Adresse) zur Auslieferung der Seite.
-            </p>
-            <p>
-                <strong>Wofür werden Ihre Daten genutzt?</strong><br>
-                Die verarbeiteten Daten werden ausschließlich zur fehlerfreien Bereitstellung der Website verwendet. Eine Nutzung zu Analyse-, Werbe- oder Profilbildungszwecken findet nicht statt.
+                Beim Aufruf der Website verarbeitet ausschließlich der Hosting-Anbieter technisch notwendige Verbindungsdaten zur Auslieferung der Seiten.
             </p>
 
             <h2>2. Hosting</h2>
             <p>
-                Diese Website wird extern gehostet. Die personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosters / der Hoster gespeichert. Hierbei kann es sich v. a. um IP-Adressen, Kontaktanfragen, Meta- und Kommunikationsdaten, Vertragsdaten, Kontaktdaten, Namen, Websitezugriffe und sonstige Daten handeln, die über eine Website generiert werden.
+                Diese Website wird über <strong>GitHub Pages</strong> bereitgestellt (GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94102, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Zugriffsdaten (insbesondere IP-Adresse, Zeitstempel, aufgerufene URL und Browser-Typ) in Server-Protokolldateien, um die Website sicher und stabil auszuliefern.
             </p>
             <p>
-                Der Einsatz des Hosters erfolgt im Interesse einer sicheren, schnellen und effizienten Bereitstellung des Online-Angebots durch einen professionellen Anbieter (Art. 6 Abs. 1 lit. f DSGVO). Die Server-Logdaten werden gelöscht, sobald sie für die Bereitstellung der Website nicht mehr erforderlich sind.
-            </p>
-            <p>
-                <strong>GitHub Pages</strong><br>
-                Diese Website wird auf GitHub Pages gehostet. GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94102, USA, verarbeitet als Auftragsverarbeiter personenbezogene Daten (insb. IP-Adressen) zum Zweck des Hostings. GitHub (Microsoft) ist unter dem EU-US-Datenschutzrahmen (EU-US Data Privacy Framework) zertifiziert, sodass für die Datenübermittlung in die USA ein angemessenes Datenschutzniveau besteht. Nähere Informationen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Datenschutzerklärung</a>.
+                Rechtsgrundlage ist das berechtigte Interesse an einer sicheren und zuverlässigen Bereitstellung dieser Website (Art. 6 Abs. 1 lit. f DSGVO). Für Datenübermittlungen in die USA ist GitHub (Microsoft) unter dem EU-US-Datenschutzrahmen (EU-US Data Privacy Framework) zertifiziert. Einzelheiten zur Datenverarbeitung und Speicherdauer durch GitHub finden Sie in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub-Datenschutzerklärung</a>.
             </p>
 
-            <h2>3. Allgemeine Hinweise und Pflichtinformationen</h2>
-
-            <h3>Datenschutz</h3>
+            <h2>3. Lokale Speicherung (Farbschema)</h2>
             <p>
-                Ich nehme den Schutz Ihrer personenbezogenen Daten sehr ernst und behandle sie vertraulich sowie entsprechend der gesetzlichen Datenschutzvorschriften und dieser Datenschutzerklärung.
+                Diese Website setzt keine Cookies. Wenn Sie das Farbschema (hell/dunkel) manuell umschalten, wird Ihre Auswahl ausschließlich lokal im <code>localStorage</code> Ihres Browsers unter dem Schlüssel <code>theme-preference</code> gespeichert, damit sie bei künftigen Besuchen erhalten bleibt. Dieser Wert wird nicht an den Server übertragen und lässt sich jederzeit über die Browser-Einstellungen löschen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG (unbedingt erforderlich für eine von Ihnen ausdrücklich gewünschte Einstellung).
             </p>
 
-            <h3>Hinweis zur verantwortlichen Stelle</h3>
+            <h2>4. Allgemeine Hinweise und Pflichtinformationen</h2>
+
+            <h3>Verantwortliche Stelle</h3>
             <p>
-                Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:<br>
+                Verantwortlich für die Datenverarbeitung auf dieser Website ist:<br>
                 Nico Sebastian Musa<br>
                 E-Mail: nico.s.musa[at]web.de
             </p>
 
             <h3>SSL- bzw. TLS-Verschlüsselung</h3>
             <p>
-                Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte eine SSL- bzw. TLS-Verschlüsselung.
+                Diese Seite nutzt aus Sicherheitsgründen eine SSL- bzw. TLS-Verschlüsselung (HTTPS).
             </p>
 
-            <h2>4. Ihre Rechte</h2>
+            <h2>5. Ihre Rechte</h2>
             <p>
-                Sie haben jederzeit das Recht, unentgeltlich Auskunft über die zu Ihrer Person gespeicherten Daten zu erhalten (Art. 15 DSGVO) sowie das Recht auf Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO), Datenübertragbarkeit (Art. 20 DSGVO) und Widerspruch (Art. 21 DSGVO). Hierzu sowie zu weiteren Fragen zum Thema Datenschutz können Sie sich jederzeit unter den im Impressum angegebenen Kontaktdaten an mich wenden. Des Weiteren steht Ihnen ein Beschwerderecht bei der zuständigen Datenschutz-Aufsichtsbehörde zu (Art. 77 DSGVO).
+                Sie haben nach der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Hierzu sowie zu weiteren Fragen zum Datenschutz können Sie sich jederzeit an die oben genannte Adresse wenden. Zudem steht Ihnen ein Beschwerderecht bei der zuständigen Datenschutz-Aufsichtsbehörde zu (Art. 77 DSGVO).
             </p>
 
-            <h2>5. Widerspruch gegen Werbe-Mails</h2>
+            <h2>6. Widerspruch gegen Werbe-Mails</h2>
             <p>
-                Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit widersprochen. Ich behalte mir ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-E-Mails, vor.
+                Der Nutzung der auf diesen Seiten veröffentlichten Kontaktdaten zur Übersendung nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird widersprochen.
             </p>
-        </div>
+        </main>
 
         <!-- Footer -->
         <footer id="footer">

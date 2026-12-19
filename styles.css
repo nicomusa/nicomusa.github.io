@@ -41,7 +41,6 @@
     --text-very-light: #6b6b6b;
     --text-nav: #505050;
     --text-nav-hover: #222222;
-    --text-nav-muted: rgba(87, 87, 87, 0.95);
     --link: #0070a3;
     --link-hover: #004f73;
     --border: #dddddd;
@@ -71,7 +70,6 @@
     --text-very-light: #8c8c8c;
     --text-nav: #9a9a9a;
     --text-nav-hover: #e0e0e0;
-    --text-nav-muted: rgba(190, 190, 190, 0.85);
     --link: #66b0ff;
     --link-hover: #99ccff;
     --border: #444444;
@@ -333,119 +331,6 @@ em {
 }
 
 /* ============================================
-   MOBILE NAV
-   ============================================ */
-#mobileNav {
-    display: none;
-    margin: 0 0 15px;
-    background: var(--bg);
-    transition: background var(--transition-speed) ease;
-}
-
-#mobileNav.is-open {
-    display: block;
-    animation: mobileNavSlideIn 0.25s ease-out;
-}
-
-#mobileNavWrapper {
-    padding: 0 0 1em;
-    border-bottom: 1px solid var(--border);
-    transition: border-color var(--transition-speed) ease;
-}
-
-#mobileNav .main-nav ul {
-    display: block;
-}
-
-#mobileNav .main-nav ul li {
-    display: block;
-    text-align: center;
-}
-
-#mobileNav a {
-    display: block;
-    padding: 0;
-    font-family: 'Jost', 'Futura PT', 'Futura', 'Century Gothic', sans-serif;
-    font-weight: 400;
-    font-size: 16px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    line-height: 2.5em;
-    color: var(--text-nav-muted);
-    text-align: center;
-    text-decoration: none;
-}
-
-#mobileMenuLink {
-    display: none;
-    margin: 0 0 25px;
-    padding: 0 0 15px;
-    border-bottom: 1px solid var(--border);
-    background-color: var(--bg);
-    text-align: center;
-    transition: border-color var(--transition-speed) ease,
-                background-color var(--transition-speed) ease;
-}
-
-#mobileMenuBtn {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    margin: 0;
-    padding: 8px 20px;
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    background: var(--bg);
-    font-family: 'Jost', 'Futura PT', 'Futura', 'Century Gothic', sans-serif;
-    font-weight: 400;
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    line-height: 1.6em;
-    color: var(--text-nav);
-    cursor: pointer;
-    transition: background var(--transition-speed) ease,
-                color var(--transition-speed) ease,
-                border-color var(--transition-speed) ease;
-}
-
-#mobileMenuBtn:hover {
-    background: var(--bg-subtle);
-}
-
-#mobileMenuBtn svg {
-    width: 18px;
-    height: 18px;
-}
-
-#mobileMenuBtn .icon-close {
-    display: none;
-}
-
-#mobileMenuBtn[aria-expanded="true"] .icon-menu {
-    display: none;
-}
-
-#mobileMenuBtn[aria-expanded="true"] .icon-close {
-    display: block;
-}
-
-#mobileMenuBtn .menu-text {
-    font-size: 14px;
-}
-
-@keyframes mobileNavSlideIn {
-    from {
-        opacity: 0;
-        transform: translateY(-8px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* ============================================
    SECTION BLOCKS (all content sections)
    ============================================ */
 .section-block {
@@ -557,22 +442,12 @@ em {
     display: block;
     width: 200px;
     height: 200px;
-    margin: 0 auto 1.5em;
+    margin: 0 auto 60px;
     border: 1px solid var(--border);
     border-radius: 50%;
     object-fit: cover;
     box-shadow: 0 2px 10px var(--shadow-light);
     transition: box-shadow var(--transition-speed) ease;
-}
-
-/* Zentriert über der Sektion: Abstand unten = Abstand oben (60px) */
-.profile-img-desktop {
-    margin-bottom: 60px;
-}
-
-/* Profilbild mobil: nur die obere Variante zeigen (unter dem Namen) */
-.profile-img-mobile {
-    display: none;
 }
 
 /* ============================================
@@ -761,27 +636,23 @@ em {
    RESPONSIVE
    ============================================ */
 
-/* Tablet & Mobile: hide desktop nav, show mobile hamburger */
+/* Tablet & Mobile: Stack header & columns, keep compact inline nav visible */
 @media (max-width: 750px) {
     #canvas {
         padding: 10px 35px 0;
     }
 
-    #topNav {
-        display: none;
-    }
-
-    #mobileMenuLink {
-        display: block;
-    }
-
     #header {
         flex-direction: column;
-        padding: 20px 0 10px;
+        padding: 20px 0 14px;
     }
 
     .header-right {
-        margin-top: 12px;
+        margin-top: 8px;
+    }
+
+    .main-nav > ul > li > a {
+        padding: 4px 12px 0;
     }
 
     .logo {
@@ -808,14 +679,8 @@ em {
         margin: 2.25em 0;
     }
 
-    /* Profilbild: mobil über Werdegang (unter dem Namen), nicht in der Spalte */
-    .profile-img-desktop {
-        display: none;
-    }
-
-    .profile-img-mobile {
-        display: block;
-        margin: 10px auto 30px;
+    .profile-img {
+        margin: 0 auto 30px;
     }
 
     .section-heading {
@@ -859,28 +724,16 @@ em {
         padding: 14px 0;
     }
 
+    .profile-img {
+        margin: 0 auto 24px;
+    }
+
     .section-divider--spacious {
         margin: 1.875em 0;
     }
 
     .section-divider--mobile {
         margin: 0.625em 0;
-    }
-
-    #mobileMenuBtn {
-        padding: 6px 16px;
-        font-size: 13px;
-    }
-}
-
-/* Desktop: hide mobile elements */
-@media (min-width: 751px) {
-    #mobileNav {
-        display: none !important;
-    }
-
-    #mobileMenuLink {
-        display: none !important;
     }
 }
 
@@ -929,8 +782,6 @@ em {
     .skip-link,
     .theme-float-btn,
     #topNav,
-    #mobileNav,
-    #mobileMenuLink,
     .footer-made {
         display: none !important;
     }
@@ -951,11 +802,8 @@ em {
     .profile-img {
         width: 110px;
         height: 110px;
-        box-shadow: none;
-    }
-
-    .profile-img-desktop {
         margin-bottom: 20px;
+        box-shadow: none;
     }
 
     .tag {

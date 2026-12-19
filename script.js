@@ -1,5 +1,5 @@
 /* ========================================
-   Nico Sebastian Musa — Theme & Mobile Nav
+   Nico Sebastian Musa — Theme Switcher
    Externes Script (kein Inline-JS) —
    erlaubt strenge Content-Security-Policy.
    ======================================== */
@@ -76,19 +76,6 @@
             } else if (typeof colorSchemeQuery.addListener === 'function') {
                 colorSchemeQuery.addListener(handleSchemeChange);
             }
-        }
-
-        // ---- Mobile Nav Toggle ----
-        var menuBtn = document.getElementById('mobileMenuBtn');
-        var mobileNav = document.getElementById('mobileNav');
-        if (menuBtn && mobileNav) {
-            var menuText = menuBtn.querySelector('.menu-text');
-            menuBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                var isOpen = mobileNav.classList.toggle('is-open');
-                menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-                if (menuText) menuText.textContent = isOpen ? 'Schließen' : 'Menü';
-            });
         }
     }
 

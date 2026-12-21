@@ -73,6 +73,19 @@
             });
         }
 
+        // ---- Herz im Footer: kurze Animation bei Klick (auch mehrfach hintereinander) ----
+        var heart = document.querySelector('.footer-heart');
+        if (heart) {
+            heart.addEventListener('click', function() {
+                heart.classList.remove('is-beating');
+                void heart.offsetWidth; // Reflow, damit die Animation neu startet
+                heart.classList.add('is-beating');
+            });
+            heart.addEventListener('animationend', function() {
+                heart.classList.remove('is-beating');
+            });
+        }
+
         // OS-Farbschema live übernehmen, solange keine manuelle Wahl gespeichert ist
         if (colorSchemeQuery) {
             var handleSchemeChange = function(e) {

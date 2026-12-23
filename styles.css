@@ -572,6 +572,15 @@ em {
     transition: color var(--transition-speed) ease;
 }
 
+/* Offene Materialien (Daten, Code, Präregistrierung) unter der Zitation */
+.publication-links {
+    grid-column: 2;
+    margin-top: 0.25em;
+    font-size: 0.875em;
+    line-height: 1.6em;
+    color: var(--text-muted);
+}
+
 /* Icon links neben der Zitation: öffnet das Lesefenster */
 .paper-open {
     grid-column: 1;

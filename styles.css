@@ -598,6 +598,30 @@ em {
     color: var(--link);
 }
 
+/* Icon im Fließtext (hinter dem Titel): nie höher als die Zeile */
+.paper-open--inline {
+    position: relative;
+    display: inline-flex;
+    width: 1.4em;
+    height: 1.4em;
+    margin: -0.2em 0 -0.2em 0.2em;
+    vertical-align: middle;
+}
+
+.paper-open--inline svg {
+    width: 1.1em;
+    height: 1.1em;
+}
+
+/* Größere Tippfläche ohne Einfluss auf die Zeile */
+@media (hover: none) {
+    .paper-open--inline::after {
+        content: '';
+        position: absolute;
+        inset: -8px;
+    }
+}
+
 /* ============================================
    LESEFENSTER
    ============================================ */
@@ -778,11 +802,27 @@ em {
 }
 
 .paper .paper-source {
+    margin-top: 1em;
     padding: 10px 14px;
     border-left: 3px solid var(--divider);
     background: var(--bg-subtle);
     font-size: 0.9em;
     line-height: 1.55;
+}
+
+.paper blockquote {
+    margin: 0 0 1em;
+    padding-left: 1.4em;
+    font-style: italic;
+}
+
+.paper .paper-epigraph {
+    margin: 1.6em 0;
+    font-style: italic;
+}
+
+.paper sup {
+    line-height: 0;
 }
 
 .paper-toc ul {

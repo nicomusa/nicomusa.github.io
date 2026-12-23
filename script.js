@@ -119,7 +119,12 @@
             var height = Math.min(window.innerHeight - 32, 860);
             var top = Math.max(16, Math.min(rect.top - 60, window.innerHeight - height - 16));
             dialog.style.setProperty('--paper-top', top + 'px');
-            dialog.style.setProperty('--paper-left', Math.round(rect.right + 4) + 'px');
+            // Rechts zu wenig Platz (Icon mitten im Text): Fenster am rechten Rand über das Icon legen
+            var left = rect.right + 4;
+            if (window.innerWidth - left - 24 < 560) {
+                left = Math.max(16, window.innerWidth - 24 - 820);
+            }
+            dialog.style.setProperty('--paper-left', Math.round(left) + 'px');
             dialog.style.setProperty('--paper-height', height + 'px');
         }
 
@@ -146,6 +151,7 @@
                 active = link;
                 history = [];
                 backBtn.hidden = true;
+                tocBtn.hidden = true;
                 link.classList.add('is-active');
                 pageLink.href = link.href;
                 dialog.setAttribute('aria-label', link.getAttribute('aria-label'));
@@ -155,10 +161,11 @@
                 loadPaper(link.href).then(function(paper) {
                     if (active !== link) return;
                     scroller.replaceChildren(paper);
+                    tocBtn.hidden = !paper.querySelector('.paper-toc');
                     scroller.scrollTop = 0;
                 }).catch(function() {
                     if (active !== link) return;
-                    var original = link.parentNode.querySelector('.publication-ref a');
+                    var original = link.parentNode.querySelector('a[target="_blank"]');
                     showStatus(text.error, original ? original.href : link.href);
                 });
             }

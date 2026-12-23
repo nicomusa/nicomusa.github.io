@@ -821,6 +821,15 @@ em {
     font-style: italic;
 }
 
+.paper-pullquote {
+    max-width: 26em;
+    margin: 1.8em auto;
+    color: var(--text);
+    font-size: 1.25em;
+    line-height: 1.45;
+    text-align: center;
+}
+
 .paper sup {
     line-height: 0;
 }

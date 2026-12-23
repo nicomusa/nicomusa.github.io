@@ -921,15 +921,6 @@ em {
     background: var(--tag-hover-bg);
 }
 
-.visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-}
-
 /* Handy und Tablet: bildschirmfüllend */
 @media (max-width: 750px), (hover: none) {
     .paper-dialog {

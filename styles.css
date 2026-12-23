@@ -544,9 +544,10 @@ em {
 }
 
 .publication-item {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    column-gap: 8px;
+    align-items: start;
     padding: 1em 0;
     border-bottom: 1px solid var(--border-light);
     transition: border-color var(--transition-speed) ease;
@@ -557,6 +558,8 @@ em {
 }
 
 .publication-ref {
+    grid-column: 2;
+    overflow-wrap: anywhere;
     color: var(--text-secondary);
     line-height: 1.6em;
     transition: color var(--transition-speed) ease;
@@ -567,6 +570,387 @@ em {
     font-weight: 400;
     color: var(--text);
     transition: color var(--transition-speed) ease;
+}
+
+/* Icon links neben der Zitation: öffnet das Lesefenster */
+.paper-open {
+    grid-column: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin: -5px 0 0 -6px;
+    border-radius: 50%;
+    color: var(--text-light);
+    transition: color var(--transition-speed) ease,
+                background-color var(--transition-speed) ease;
+}
+
+.paper-open svg {
+    width: 21px;
+    height: 21px;
+}
+
+.paper-open:hover,
+.paper-open.is-active {
+    background-color: var(--tag-bg);
+    color: var(--link);
+}
+
+/* ============================================
+   LESEFENSTER
+   ============================================ */
+.paper-dialog {
+    position: fixed;
+    inset: auto;
+    top: var(--paper-top, 5vh);
+    left: var(--paper-left, 5vw);
+    z-index: 10001;
+    width: min(820px, calc(100vw - var(--paper-left, 5vw) - 24px));
+    max-width: none;
+    height: var(--paper-height, 90vh);
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.28);
+    overflow: hidden;
+}
+
+.paper-dialog[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.paper-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.paper-bar {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 8px 6px 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.paper-bar button,
+.paper-bar a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    color: var(--text-nav);
+    font-family: 'Jost', 'Futura PT', 'Futura', 'Century Gothic', sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.paper-bar button:hover,
+.paper-bar a:hover {
+    background: var(--tag-bg);
+    color: var(--text-nav-hover);
+}
+
+.paper-bar [hidden] {
+    display: none;
+}
+
+.paper-bar .paper-toc-btn {
+    margin-left: -10px;
+}
+
+.paper-bar .paper-close {
+    justify-content: center;
+    width: 40px;
+    min-height: 40px;
+    padding: 0;
+}
+
+.paper-bar .paper-close svg {
+    width: 20px;
+    height: 20px;
+}
+
+.paper-bar-space {
+    flex: 1;
+}
+
+.paper-scroll {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    padding: 24px 32px 48px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.paper-scroll:focus {
+    outline: none;
+}
+
+.paper-status {
+    color: var(--text-muted);
+}
+
+.has-paper-modal {
+    overflow: hidden;
+}
+
+/* ----- Lesetext (im Fenster und als eigene Seite) ----- */
+.paper-page {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.paper {
+    color: var(--text-secondary);
+    line-height: 1.65;
+    overflow-wrap: break-word;
+}
+
+.paper p,
+.paper-list,
+.paper-info {
+    margin-bottom: 1em;
+}
+
+.paper h2,
+.paper h3,
+.paper h4,
+.paper h5,
+.paper h6 {
+    color: var(--text);
+    line-height: 1.3;
+    scroll-margin-top: 16px;
+}
+
+.paper-title {
+    margin-bottom: 0.6em;
+    font-family: 'Jost', 'Futura PT', 'Futura', 'Century Gothic', sans-serif;
+    font-weight: 400;
+    font-size: 1.5em;
+}
+
+.paper h3 {
+    margin: 1.8em 0 0.7em;
+    font-family: 'Jost', 'Futura PT', 'Futura', 'Century Gothic', sans-serif;
+    font-weight: 400;
+    font-size: 1.3em;
+}
+
+.paper h4 {
+    margin: 1.5em 0 0.5em;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.paper h5,
+.paper h6 {
+    margin: 1.2em 0 0.4em;
+    font-size: 1em;
+    font-weight: 600;
+}
+
+.paper h6 {
+    font-style: italic;
+    font-weight: 400;
+}
+
+.paper .paper-authors {
+    margin-bottom: 0;
+    color: var(--text);
+}
+
+.paper .paper-affil {
+    color: var(--text-muted);
+    font-size: 0.95em;
+}
+
+.paper .paper-source {
+    padding: 10px 14px;
+    border-left: 3px solid var(--divider);
+    background: var(--bg-subtle);
+    font-size: 0.9em;
+    line-height: 1.55;
+}
+
+.paper-toc ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.paper-toc li a {
+    display: inline-block;
+    padding: 4px 0;
+}
+
+.paper-list {
+    padding-left: 1.2em;
+}
+
+.paper-list p {
+    margin-bottom: 0.5em;
+}
+
+.paper-figure,
+.paper-table {
+    margin: 1.6em 0;
+}
+
+.paper-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    padding: 8px;
+    background: #ffffff;
+}
+
+.paper figcaption,
+.paper-note {
+    font-size: 0.92em;
+    line-height: 1.5;
+}
+
+.paper-figure figcaption {
+    margin-top: 0.7em;
+}
+
+.paper-table figcaption {
+    margin-bottom: 0.7em;
+}
+
+.paper-note {
+    margin-top: 0.7em;
+}
+
+.paper .paper-label {
+    margin: 1.6em 0 0;
+}
+
+.paper-table-scroll {
+    margin-bottom: 0.7em;
+    overflow-x: auto;
+}
+
+.paper-table-scroll:focus-visible {
+    outline: 2px solid var(--focus-outline);
+    outline-offset: 2px;
+}
+
+.paper table {
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 1px solid var(--text-muted);
+    border-bottom: 1px solid var(--text-muted);
+    font-size: 0.88em;
+    line-height: 1.4;
+}
+
+.paper th,
+.paper td {
+    padding: 6px 10px 6px 0;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: normal;
+}
+
+.paper thead th {
+    border-bottom: 1px solid var(--text-muted);
+    font-weight: 600;
+    vertical-align: bottom;
+}
+
+.paper .ta-center {
+    text-align: center;
+}
+
+.paper .ta-right {
+    text-align: right;
+}
+
+.paper math {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.paper-info dt {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.paper-info dd {
+    margin-bottom: 0.7em;
+}
+
+.paper-refs {
+    padding-left: 2.2em;
+    font-size: 0.92em;
+}
+
+.paper-refs li {
+    margin-bottom: 0.5em;
+    overflow-wrap: anywhere;
+}
+
+.paper .paper-ref {
+    margin-bottom: 0.5em;
+    padding-left: 2em;
+    font-size: 0.92em;
+    text-indent: -2em;
+    overflow-wrap: anywhere;
+}
+
+.paper .is-target {
+    background: var(--tag-hover-bg);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* Handy und Tablet: bildschirmfüllend */
+@media (max-width: 750px), (hover: none) {
+    .paper-dialog {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        border-radius: 0;
+    }
+
+    .paper-scroll {
+        padding: 18px 20px 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .publication-item {
+        grid-template-columns: 30px minmax(0, 1fr);
+        column-gap: 2px;
+    }
 }
 
 /* ============================================
@@ -883,7 +1267,10 @@ em {
     .float-controls,
     .theme-float-btn,
     #topNav,
-    .footer-made {
+    .footer-made,
+    .paper-open,
+    .paper-dialog,
+    .paper-toc {
         display: none !important;
     }
 

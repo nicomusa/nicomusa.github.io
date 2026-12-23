@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Sicherheit: Content-Security-Policy (rein lokal, keine Drittanbieter) + Referrer -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- Lesefassung: Suchmaschinen sollen das Original zeigen -->
+    <meta name="robots" content="noindex">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" sizes="32x32" href="favicon.ico">
+
+    <title>Moral Flocking: How Shared Moral Foundations Shape the Social Network among First-Semester University Students [Preprint] – Nico Sebastian Musa</title>
+    <meta name="description" content="Reading version of the preprint on PsychArchives (doi:10.23668/psycharchives.22534).">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)">
+
+    <script src="script.js?v=6"></script>
+    <link rel="stylesheet" href="styles.css?v=6">
+</head>
+<body id="top">
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="float-controls">
+        <button id="themeToggle" class="theme-float-btn" type="button" aria-label="Switch color scheme" aria-pressed="false" title="Switch color scheme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+        </button>
+    </div>
+
+    <div id="canvas">
+        <header id="header">
+            <div id="logo">
+                <h1 class="logo"><a href="index-en.html#publications">Nico Sebastian Musa, M.Sc.</a></h1>
+            </div>
+        </header>
+
+        <div class="page-divider"></div>
+
+        <main id="main-content" class="paper-page" tabindex="-1">
+<article class="paper" lang="en">
+<header class="paper-header">
+<h2 class="paper-title">Moral Flocking: How Shared Moral Foundations Shape the Social Network among First-Semester University Students</h2>
+<p class="paper-authors">Nico S. Musa, Sarah M. Müller, and Frederic R. Hopp</p>
+<p class="paper-affil">Leibniz Institute for Psychology (ZPID) and Trier University, Trier, Germany</p>
+<p class="paper-source">Preprint, not peer reviewed. PsychArchives, 2026. <a href="https://doi.org/10.23668/psycharchives.22534" target="_blank" rel="noopener">https://doi.org/10.23668/psycharchives.22534</a><br>© 2026 Musa, Müller, and Hopp, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a>. Reformatted for this website; the text is unchanged, and the authoritative version is the one at PsychArchives.</p>
+</header>
+<section class="paper-abstract" id="lesen-moral-flocking-abstract">
+<h3>Abstract</h3>
+<p>Inferences about moral character are central to impression formation, yet how shared moral values relate to offline tie formation remains largely untested. In this preregistered, full-roster study of a German first-semester psychology cohort (<em>N</em> = 112 of 331, 33.84% coverage), we mapped the social ties the cohort formed. Moral foundation similarity was associated with tie formation and held across three further analyses, but the association was small and of the same magnitude as similarity in agreeableness, an established predictor of social ties. The preregistered models for foundation-specific homophily did not converge; in a reduced model, only Authority showed an effect, and the binding and individualizing foundations did not differ in average moral homophily. Centrality and brokerage were unrelated to students’ moral foundation endorsements, whereas network communities differed in theirs. Moral homophily is thus detectable where offline networks first form; yet whether it organizes them needs denser, repeated observation.</p>
+<p><em>Keywords:</em> social network, moral foundations, MFQ-2, Germany, political ideology, personality<em><br>
+</em></p>
+</section>
+<nav class="paper-toc" aria-label="Contents" id="lesen-moral-flocking-toc"><h3>Contents</h3><ul><li><a href="#lesen-moral-flocking-author-note">Author Note</a></li><li><a href="#lesen-moral-flocking-introduction">Introduction</a></li><li><a href="#lesen-moral-flocking-method">Method</a></li><li><a href="#lesen-moral-flocking-results">Results</a></li><li><a href="#lesen-moral-flocking-discussion">Discussion</a></li><li><a href="#lesen-moral-flocking-references">References</a></li><li><a href="#lesen-moral-flocking-supplemental-analyses">Supplemental Analyses</a></li></ul></nav>
+<section id="lesen-moral-flocking-author-note">
+<h3>Author Note</h3>
+<p>Nico S. Musa <a href="https://orcid.org/0009-0008-7685-4877" target="_blank" rel="noopener">https://orcid.org/0009-0008-7685-4877</a>; Frederic R. Hopp <a href="https://orcid.org/0000-0002-0866-064X" target="_blank" rel="noopener">https://orcid.org/0000-0002-0866-064X</a>.</p>
+<p>All participants gave informed consent prior to participation, both in writing and orally. The authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article, and received no specific funding for this work.</p>
+<p>Author contributions (CRediT): Conceptualization: N. S. Musa, F. R. Hopp. Data curation, formal analysis, investigation, software, validation, visualization, writing (original draft): N. S. Musa. Methodology: N. S. Musa, S. M. Müller, F. R. Hopp. Project administration and supervision: F. R. Hopp. Writing (review and editing): S. M. Müller, F. R. Hopp.</p>
+<p>Correspondence concerning this article should be addressed to Frederic R. Hopp, Leibniz Institute for Psychology (ZPID), Universitätsring 15, 54296 Trier, Germany. Email: fhopp@leibniz-psychology.org</p>
+</section>
+<section id="lesen-moral-flocking-introduction">
+<h3 class="visually-hidden">Introduction</h3>
+<p>Individual moral convictions emerge partly through social interaction and, reciprocally, structure patterns of affiliation and relationship formation (Skitka et al., 2005). By selectively associating with morally similar others, individuals construct social environments that reinforce their values and foster shared reality, thereby promoting social cohesion and belonging (Higgins, 2019). Consequently, social network composition both reflects and sustains moral and political worldviews (Friedkin &amp; Johnsen, 2011; Mepham et al., 2025). Understanding how shared moral views relate to the organization of social ties is therefore central to explaining how moral communities form and persist.</p>
+<p>The principle of homophily—‘love of the same’ or the preference for interaction with similar others—constitutes a fundamental organizing force in social networks (McPherson et al., 2001). While demographic (Block &amp; Grund, 2014; Kossinets &amp; Watts, 2009) and behavioral similarity (Bhargava et al., 2023) have received extensive attention in research, <em>moral homophily</em> has emerged as a distinct mechanism driving relationship formation (Dehghani et al., 2016; Kasahara &amp; Karasawa, 2025). Moral homophily reflects the need to socially affirm moral beliefs as objective truths (Higgins, 2019; Skitka et al., 2005) and the coordinating function of moral cognition (DeScioli &amp; Kurzban, 2009, 2013; Sobeh &amp; Shamay-Tsoory, 2025). Because moral coordination reduces social risks and raises the reputational benefits of stances aligned with the group, it should draw morally similar individuals together (Decety, 2024; Sperber &amp; Baumard, 2012). We therefore predicted that the network of moral foundation similarity would correlate positively with the observed social network (H1).</p>
+<p>Moral Foundations Theory (MFT; Graham et al., 2009, 2013; Haidt, 2007) offers a framework to define moral foundation similarity and to examine whether it drives social bonding, and if so, through which specific foundations. The original five-factor model posits that five foundations ground moral judgments: (1) Care (harm and compassion), (2) Fairness (justice and rights), (3) Loyalty (group solidarity), (4) Authority (tradition and social order), and (5) Purity (sanctity and contamination avoidance). However, the standard Moral Foundations Questionnaire (MFQ-30/MFQ-1), which aims to measure endorsement of these five foundations, exhibits suboptimal psychometric properties despite demonstrating ideological differences (Graham et al., 2009; Harper &amp; Rhodes, 2021; Iurino &amp; Saucier, 2020). The revised MFQ-2 addresses these limitations by splitting Fairness into Proportionality (merit-based) and Equality (equal treatment), yielding a six-factor model with enhanced reliability and cross-cultural validity (Atari et al., 2023). Hence, we employed the MFQ-2 in its German adaptation (Musa et al., 2026), which was designed to replicate the six-factor structure of the English original (Atari et al., 2023).</p>
+<p>Despite accumulating evidence for moral homophily, three critical gaps persist. First, while MFT-based research indicates that binding foundations (Proportionality, Loyalty, Authority, and particularly Purity) predict social distance and homophily more consistently than individualizing foundations (Care, Equality; Dehghani et al., 2016; Singh et al., 2021), their relative importance for social tie formation remains unclear. Second, individuals vary substantially in their propensity to form morally homophilous social ties (Matthews et al., 2023), yet we lack a systematic understanding of which individual differences—such as tolerance for moral dissimilarity or willingness to engage across moral divides—explain this variation. Third, most research has focused on online contexts (e.g., Brady et al., 2017; Singh et al., 2021), where Purity concerns were inferred from text rather than measured (Dehghani et al., 2016), leaving offline moral homophily underexplored.</p>
+<p>Returning to the first gap, the binding foundations are theorized to coordinate group cohesion and in-group boundaries (Graham et al., 2013; Hoover et al., 2021), so they may be particularly salient for social tie formation. Accordingly, we predicted that homophily would be significantly stronger on the binding than on the individualizing foundations (H2).</p>
+<p>Tie formation is only one direction of this relationship; network position may also feed back on moral foundation endorsements. Social Influence Theory predicts that normative pressure moves well-connected individuals toward the group average (Friedkin &amp; Johnsen, 2011), so central individuals should come to embody a network’s shared reality (Higgins, 2019), whereas peripheral ones retain more idiosyncratic endorsements. We therefore expected that individuals with higher degree centrality would exhibit greater moral typicality (H3).</p>
+<p>To separate moral homophily from adjacent forms of similarity, we assessed two categories of individual characteristics. First, political ideology and religiosity capture worldview homophily, which may confound moral foundation similarity effects, because political attitudes are often moralized (Hatemi et al., 2019) and projected onto politically similar others (Bruchmann et al., 2018; Hopp et al., 2023), while religiosity supplies institutionalized moral frameworks and fosters in-group ties (Graham &amp; Haidt, 2010). Second, extraversion predicts network size (Lepri et al., 2016) and agreeableness predicts the quality of social bonds (Tov et al., 2016). Both traits may therefore foster social integration independently of moral alignment, whereas need to belong (Baumeister &amp; Leary, 1995) may heighten sensitivity to moral alignment in partner choice and thus moderate homophily.</p>
+<p>The second gap concerns individual susceptibility to moral homophily. Moral relativism and moral idealism operationalize tolerance for moral dissimilarity (Forsyth, 1980; O’Boyle &amp; Forsyth, 2021). Relativists, who reject universal moral truths, face lower entry costs across moral divides and should occupy brokering positions, whereas idealists should prefer morally aligned, tightly clustered neighborhoods (Matthews et al., 2023). We further hypothesized that moral relativism would be associated with elevated betweenness centrality (H4a), and moral idealism with higher local clustering coefficients (H4b).</p>
+<p>Addressing these gaps requires methods that capture the relational and interdependent nature of social tie formation. Traditional regression approaches treat dyadic relationships as independent, a practice that violates statistical assumptions in network structures and confounds observed homophily with structural processes such as transitivity or preferential attachment (Block, 2015; Lusher et al., 2013; Robins et al., 2007). Network analytic approaches provide the necessary tools to disentangle these mechanisms (Snijders et al., 2010; Wasserman &amp; Faust, 1994). Our empirical context, a real-world cohort of first-semester psychology students, lets us observe network formation from its beginning and offline, where the third gap lies. Students enter university with few pre-existing social ties, so the ties they form first carry little prior structure to confound moral foundation similarity. By applying complementary network analytic approaches to <em>de novo</em> social network formation among first-semester university students, this study measures how far moral foundations reach into the social ties a cohort forms, and where that reach ends.</p>
+</section>
+<section id="lesen-moral-flocking-method">
+<h3>Method</h3>
+<p>This study was preregistered before data collection. The preregistration covers the study design, the planned sample size, the inclusion and exclusion criteria, and the planned analyses. It is publicly archived at <a href="https://doi.org/10.23668/psycharchives.21506" target="_blank" rel="noopener">https://doi.org/10.23668/psycharchives.21506</a>. The preregistration specifies no contingencies for estimation failure or low network coverage; the decisions we took when those situations arose are reported below and are not preregistered. Every deviation from the preregistered plan is mentioned in the text and listed in the deviations section below, and every analysis that was not preregistered is labeled as such. De-identified data, the materials, the analysis code and the codebook are deposited in PsychArchives and will be released with persistent identifiers on publication. We report all preregistered analyses in the main text or the supplemental material, and all measures, manipulations, and exclusions in this study.</p>
+<h4 id="lesen-moral-flocking-ethics-information">Ethics Information</h4>
+<p>The research protocol for this study was approved by the Ethics Committee of Trier University (EK Nr. 96/2025). Participants completing the survey received 0.5 credits toward their required research participation hours via the university’s SONA system.</p>
+<h4 id="lesen-moral-flocking-design">Design</h4>
+<p>We employed a cross-sectional, correlational network design within a cohort of first-semester psychology students at a German university. Data were collected between mid-January and late February 2026, beginning about three months after semester commencement, capturing the network in a nascent but partially developed state. We restricted eligibility to students actively enrolled in the first-semester psychology bachelor’s program at that university and proficient in German. We recruited participants through e-mails to the cohort and announcements on social media. Participation meant completing the online survey, which included the social nomination task. The full-roster approach reduces measurement error from missing nodes and keeps non-participants on the paths used for geodesic distances (Borgatti et al., 2024).</p>
+<h4 id="lesen-moral-flocking-measures">Measures</h4>
+<p>We assessed moral foundations with the German adaptation of the MFQ-2 (Musa et al., 2026). Political ideology was assessed via three items (a standard 10-point left–right self-placement scale, and two 0–100 continuous slider scales for social and economic orientation), and religiosity with one item measuring the personal importance of spiritual belief on a 0–100 continuous slider scale. We also recorded the party participants felt closest to (13 options), which later serves as a categorical political ideology control, and, for descriptive purposes only, the federal state in which they had spent most of their lives (16 options). Participants also completed the German Big Five Inventory-2-Short Form (BFI-2-S) for agreeableness and extraversion (Rammstedt et al., 2018). We assessed social motivation using the German Need to Belong Scale (NBB; Renner, 2006). Finally, we measured ethical positions with the German adaptation of the Ethics Position Questionnaire-5 (Teichmann et al., 2025).</p>
+<p>Participants responded to an unconstrained social nomination task (adapted from Parkinson et al., 2017): “Consider the people with whom you like to spend your free time. Since you arrived at Trier University, who are the classmates you have been with most often for informal social activities, such as going out to lunch, dinner, drinks, films, visiting one another’s homes, and so on? Please nominate those people; there is no limit to the number of people you can nominate”. The module drew on a complete alphabetical roster of the entire first-semester cohort (<em>N</em> = 331), so that participants could nominate any fellow students. We chose this unconstrained list-based approach to allow for natural variation in degree centrality and to avoid biases associated with fixed-choice designs (Borgatti et al., 2024). Names were entered through a search field that displayed full names from the roster. In cases of ambiguity participants were instructed to select all potential matches.</p>
+<p>The survey ran on the Unipark platform and embedded three instructed-response attention checks, two within the MFQ-2 and one within the EPQ-5. Completion took 16.10 min on average (<em>SD</em> = 7.66). Items were randomized within each questionnaire, whereas questionnaire order was fixed, with the social nomination task last to avoid priming the self-report measures. Finally, participants reported whether they had used an AI agent, assured that their answer would not affect their survey credit.</p>
+<h4 id="lesen-moral-flocking-sampling-plan">Sampling Plan</h4>
+<p>The primary objective was to recruit as many participants as feasible from the entire first-semester psychology bachelor’s cohort at that university (<em>N</em> ≈ 330; as indicated by number of introductory course participants). We targeted at least <em>N</em> ≈ 264, a coverage of 80%, exceeding the 60% minimum recommended for inference in bounded networks (Borgatti et al., 2024). That target was not met, since only <em>N</em> = 112 of 331 cohort members participated, representing a coverage of 33.84%. Data collection ran to a fixed end date; no interim analysis influenced further data collection.</p>
+<h4 id="lesen-moral-flocking-analysis-plan">Analysis Plan</h4>
+<h5 id="lesen-moral-flocking-data-preparation-and-screening">Data Preparation and Screening</h5>
+<p>The preregistered exclusion criteria were exhaustive, so no case was removed on any other ground. Participants without nominations were retained, as was the response to the AI-agent check, which served as a data-quality indicator rather than an exclusion criterion. The first stage excluded participants case-wise if they failed one or more of the three embedded instructed-response attention checks or responded invariantly, defined as a standard deviation below .50 across the 36 MFQ-2 items (Leiner, 2019). To handle non-selective nominating, we also excluded participants nominating more than 50% of the entire cohort. Finally, we excluded participants with more than 10% missing items on any psycho-social scale.</p>
+<p>The dataset remaining after these case-wise exclusions was then screened at the variable level. We examined skewness and kurtosis of all scale scores and of age, flagging values beyond |2| and |7| respectively; no variable exceeded either threshold. As extreme values on Likert scales represent valid endorsements, we did not remove outliers. Item-level missing data were handled by mean imputation where fewer than 10% of a scale’s items were missing. For the primary analyses we excluded cases pairwise on the variables involved. We then computed subscale scores for the MFQ-2, BFI-2-S, EPQ-5, and NBB by averaging the respective items. McDonald’s omega (ω) is reported as the measure of internal consistency, calculated from the factor loadings of each scale’s measurement model (Flora, 2020).</p>
+<h5 id="lesen-moral-flocking-network-construction">Network Construction</h5>
+<p>Unlike psychometric network models, which map relations between items or scales (Borsboom et al., 2021), the nodes here are individuals and the edges their social connections (Parkinson et al., 2017). Two distinct levels of networks were constructed using the igraph package in R (Csárdi et al., 2025). The social network was constructed as a directed graph based on the full roster nominations. It contains participating nodes, who completed the survey and thereby provided attribute data, and non-participating nodes, who were on the roster and could be nominated but supplied no attributes. We calculated density, reciprocity and transitivity for this directed global network. For analyses requiring undirected networks—specifically, centrality measures (H3, H4a)—we symmetrized the graph using the ‘OR’ rule: An undirected edge exists between <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>i</mi></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>j</mi></semantics></math> if either <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>i</mi></semantics></math> nominated <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>j</mi></semantics></math>, or vice versa (Borgatti et al., 2024). This global network was used to calculate geodesic distances and global centrality metrics.</p>
+<p>For analyses requiring attributes on both nodes (H1, H2), we extracted the induced subgraph containing only participating nodes. In this reduced social network, an edge exists only if both <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>i</mi></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>j</mi></semantics></math> are participants and a nomination occurred. For quadratic assignment procedure (QAP) tests (H1), this subgraph was symmetrized using the ‘OR’ rule. For ERGM analyses (H2), the directed nature of nominations was retained.</p>
+<p>Parallel to the social subgraph, we constructed the moral foundation similarity network as a fully connected, weighted, undirected graph including only the participating nodes. The edge weight between any two participants <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>i</mi></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>j</mi></semantics></math> reflects the Pearson correlation coefficient between their moral foundation profile vectors, that is, their six MFQ-2 subscale scores: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msub><mi>w</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mspace width="0.222em"></mspace><mo>=</mo><mspace width="0.222em"></mspace><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>M</mi><msub><mi>P</mi><mi>i</mi></msub><mo>,</mo><mspace width="0.222em"></mspace><mi>M</mi><msub><mi>P</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow></semantics></math>. Pearson correlation is chosen because it captures profile similarity rather than absolute differences in magnitude. Standardizing each foundation across participants before correlating removes the normative profile, so the index expresses distinctive rather than normative similarity (Furr, 2008). The profile comprises only six values, however, so the index separates dyads coarsely; its dispersion across all dyads is given in the supplement. The remaining attributes were not modeled as edges but entered as dyadic covariates in the multiple regression quadratic assignment procedure (MRQAP) models (absdiff terms) and as predictors or outcomes in the centrality regressions.</p>
+<h5 id="lesen-moral-flocking-hypothesis-testing">Hypothesis Testing</h5>
+<p>To test H1, the overall structural correspondence between social ties and moral foundation similarity, we employed a QAP correlation test (Krackhardt, 1988) using the qaptest function from the sna package (Butts, 2024) on the two matrices described above, against 5,000 permutations. H1 is supported if the observed QAP correlation is positive and statistically significant at <em>p</em> &lt; .05 (two-tailed). As a non-preregistered sensitivity analysis, we also tested H1 using only reciprocated (mutual) nominations in the social network, as mutual ties may reflect stronger bonds.</p>
+<p>Two further analyses, neither of them preregistered, accompanied the QAP correlation as robustness checks for H1. First, we estimated a logistic MRQAP with the netlogit function from the sna package (Butts, 2024), regressing the binary tie matrix on moral foundation similarity while holding gender matching and age difference constant, with significance assessed against 5,000 QAP permutations. Second, because permutation-based and model-based treatments of dyadic dependence rest on different assumptions, we fitted a dyadic generalized linear mixed model with a logit link and crossed random intercepts for both dyad members, adjusting for gender matching and for differences in age, political ideology, religiosity, extraversion and agreeableness, using the lme4 package (Bates et al., 2015).</p>
+<p>Following this global test of structural alignment, we investigated foundation-specific homophily effects (H2) using ERGMs (Lusher et al., 2013; Robins et al., 2007) estimated on the directed induced subgraph. We fitted four nested models using the ergm package in R (Hunter et al., 2008); the preregistration fixes their number but not which foundation enters which, so the composition listed in the supplement is ours. To capture transitivity while avoiding the degeneracy problems of simpler triangle count terms, we included the geometrically weighted edge-wise shared partners (gwesp) term (Hunter et al., 2008). All models were estimated by Markov chain Monte Carlo with 100,000 burn-in and 100,000 sampling draws. H2 is supported if the average absolute effect size of the binding foundations is significantly larger than that of the individualizing foundations. The preregistration sets no criterion for individual foundation parameters; those are reported for completeness. It also excludes Proportionality from the group comparison altogether (see Deviations).</p>
+<p>To test H3, which examines social integration as a predictor of moral conformity, moral typicality was operationalized as the Pearson correlation between each participant’s raw moral foundation profile vector and the cohort’s mean moral foundation profile vector (calculated as the element-wise mean across all participants’ raw MFQ-2 subscale scores). Raw rather than z-standardized scores are necessary here because standardizing each foundation across participants makes the cohort mean the zero vector, with which a correlation is undefined. The z-standardized profiles specified in the preregistration are used where they are well defined, namely for the moral foundation similarity matrix underlying H1 and H2. We modeled degree centrality (derived from the symmetrized global social network) as the predictor of moral typicality via ordinary least squares (OLS) regression, with age and gender as preregistered covariates: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>M</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>_</mi><mi>T</mi><mi>y</mi><mi>p</mi><mi>i</mi><mi>c</mi><mi>a</mi><mi>l</mi><mi>i</mi><mi>t</mi><mi>y</mi><mspace width="0.222em"></mspace><mo>=</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₀</mi><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₁</mi><mo stretchy="false" form="prefix">(</mo><mi>D</mi><mi>e</mi><mi>g</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>_</mi><mi>C</mi><mi>e</mi><mi>n</mi><mi>t</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>i</mi><mi>t</mi><mi>y</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₂</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>g</mi><mi>e</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₃</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mi>e</mi><mi>n</mi><mi>d</mi><mi>e</mi><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>ε</mi><mi>.</mi></mrow></semantics></math> H3 is supported if β₁ &gt; 0 and <em>p</em> &lt; .05 (one-tailed). To assess robustness and account for potential non-normality in the centrality distribution, we calculated 95% confidence intervals for all regression coefficients using case-resampling bootstrap with 1,000 iterations via the boot package (Canty &amp; Ripley, 2025). As an exploratory analysis, we also tested the reverse relationship, from typicality to centrality.</p>
+<p>Finally, to test H4 regarding the role of ethical positions in network positioning, we conducted two separate OLS regressions. H4a tests whether moral relativism predicts brokerage positions: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>B</mi><mi>e</mi><mi>t</mi><mi>w</mi><mi>e</mi><mi>e</mi><mi>n</mi><mi>n</mi><mi>e</mi><mi>s</mi><mi>s</mi><mi>_</mi><mi>C</mi><mi>e</mi><mi>n</mi><mi>t</mi><mi>r</mi><mi>a</mi><mi>l</mi><mi>i</mi><mi>t</mi><mi>y</mi><mspace width="0.222em"></mspace><mo>=</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₀</mi><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₁</mi><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mspace width="0.222em"></mspace><mi>R</mi><mi>e</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>i</mi><mi>v</mi><mi>i</mi><mi>s</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₂</mi><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mspace width="0.222em"></mspace><mi>I</mi><mi>d</mi><mi>e</mi><mi>a</mi><mi>l</mi><mi>i</mi><mi>s</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₃</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>g</mi><mi>e</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₄</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mi>e</mi><mi>n</mi><mi>d</mi><mi>e</mi><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>ε</mi></mrow></semantics></math>. Betweenness was calculated on the symmetrized global network as the normalized proportion of shortest paths passing through each participant, with moral idealism, age and gender as preregistered covariates. H4b tests whether moral idealism predicts dense local networks: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>L</mi><mi>o</mi><mi>c</mi><mi>a</mi><mi>l</mi><mi>_</mi><mi>C</mi><mi>l</mi><mi>u</mi><mi>s</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>i</mi><mi>n</mi><mi>g</mi><mi>_</mi><mi>C</mi><mi>o</mi><mi>e</mi><mi>f</mi><mi>f</mi><mi>i</mi><mi>c</mi><mi>i</mi><mi>e</mi><mi>n</mi><mi>t</mi><mspace width="0.222em"></mspace><mo>=</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₀</mi><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₁</mi><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mspace width="0.222em"></mspace><mi>I</mi><mi>d</mi><mi>e</mi><mi>a</mi><mi>l</mi><mi>i</mi><mi>s</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₂</mi><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mspace width="0.222em"></mspace><mi>R</mi><mi>e</mi><mi>l</mi><mi>a</mi><mi>t</mi><mi>i</mi><mi>v</mi><mi>i</mi><mi>s</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₃</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>g</mi><mi>e</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>β</mi><mi>₄</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mi>e</mi><mi>n</mi><mi>d</mi><mi>e</mi><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><mi>ε</mi></mrow></semantics></math>. The local clustering coefficient (Watts &amp; Strogatz, 1998) was calculated within the symmetrized induced subgraph, because unobserved edges between non-participating nodes would deflate clustering estimates; it is undefined below a degree of two, which leaves <em>n</em> = 78. Both hypotheses are supported if β₁ &gt; 0 and <em>p</em> &lt; .05 (one-tailed). They carry the same covariate set and bootstrapped 95% confidence intervals (1,000 iterations).</p>
+<p>Each of the H3 and H4 regressions was preceded by the same battery of assumption checks, reported regardless of outcome: multicollinearity (variance inflation factors), normality of residuals (Shapiro–Wilk), homoscedasticity (non-constant variance test), linearity (regression specification error test), and independence of residuals. The results are given in full in Table S1. The last check is decisive for network data, because connected students may have correlated residuals. We therefore computed Moran’s I on the model residuals with the symmetrized adjacency matrix as the weight matrix (ape package; Paradis &amp; Schliep, 2019). Because all H3 and H4 inference rests on bootstrapped confidence intervals rather than on parametric standard errors, deviations from normality and homoscedasticity do not threaten it. Misspecification and residual dependence would threaten it, and both are flagged in the Results where they occur.</p>
+<h5 id="lesen-moral-flocking-exploratory-analyses">Exploratory Analyses</h5>
+<p>We conducted four pre-planned exploratory analyses. First, we applied the Louvain community detection algorithm (Blondel et al., 2008) in the induced subgraph. We calculated each community’s average moral foundation profile and tested whether communities differ using permutational multivariate analysis of variance (Anderson &amp; Walsh, 2013). This PERMANOVA ran via the adonis2 function in the vegan package (Oksanen et al., 2026), which is robust to violations of parametric assumptions. We used 9,999 permutations, with statistical significance set at <em>p</em> &lt; .05. As a non-preregistered complementary analysis, we also applied Louvain to the moral foundation similarity network (thresholded to retain the top 20% of edge weights, with sensitivity analyses at 15% and 25%) and we calculated normalized mutual information (NMI) between the social and moral community structures, testing significance via 1,000 permutations. In two non-preregistered robustness checks, the observed modularity was compared against a null distribution from 5,000 degree-preserving rewirings of the network, and the detection was repeated with the Leiden algorithm (Traag et al., 2019). Both are reported in the supplement (see Table S2).</p>
+<p>Second, to assess ideological confounding, we compared the corresponding MRQAP models (binding foundations only) estimated with and without the political ideology and religiosity controls. We calculated the percentage reduction in each foundation’s absdiff coefficient as: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>%</mi><mspace width="0.222em"></mspace><mi>R</mi><mi>e</mi><mi>d</mi><mi>u</mi><mi>c</mi><mi>t</mi><mi>i</mi><mi>o</mi><mi>n</mi><mspace width="0.222em"></mspace><mo>=</mo></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>β</mi><mrow><mi>w</mi><mi>i</mi><mi>t</mi><mi>h</mi><mi>o</mi><mi>u</mi><mi>t</mi></mrow></msub><mo stretchy="false" form="prefix">|</mo><mspace width="0.222em"></mspace><mo>−</mo><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">|</mo><msub><mi>β</mi><mrow><mi>w</mi><mi>i</mi><mi>t</mi><mi>h</mi></mrow></msub><mo stretchy="false" form="prefix">|</mo><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>β</mi><mrow><mi>w</mi><mi>i</mi><mi>t</mi><mi>h</mi><mi>o</mi><mi>u</mi><mi>t</mi></mrow></msub><mo stretchy="false" form="prefix">|</mo></mrow></mfrac><mo>×</mo><mn>100</mn></mrow></semantics></math>. Substantial reduction (&gt;30%) would suggest confounding, whereas minimal reduction (&lt;10%) would support the distinctiveness of moral foundation homophily from broader ideological alignment.</p>
+<p>Third, to explore personality moderation of moral homophily, we conducted median splits on extraversion, agreeableness, and the need to belong. For each trait, we conducted separate QAP tests (5,000 permutations each) on the high and low subgroups and compared the resulting correlation coefficients using Fisher’s z-transformation: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>z</mi><mo>=</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>z</mi><mn>1</mn></msub><mo>−</mo><msub><mi>z</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mrow><msqrt><mrow><mo stretchy="false" form="prefix">(</mo><mfrac><mn>1</mn><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>n</mi><mn>1</mn></msub><mo>−</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>n</mi><mn>2</mn></msub><mo>−</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow></msqrt><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow></semantics></math>, where <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>z</mi><mn>1</mn></msub></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>z</mi><mn>2</mn></msub></semantics></math> are the Fisher-transformed correlations for each subgroup. Significant differences (|z| &gt; 1.96, <em>p</em> &lt; .05) would indicate moderation.</p>
+<p>Finally, we investigated whether the degree of social separation predicts moral foundation similarity. We employed an intersubject representational similarity analysis (IS-RSA) framework using a linear mixed model with crossed random effects to account for the interdependence of dyadic data (Chen et al., 2017). The dependent variable is moral distance, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>M</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mspace width="0.222em"></mspace><mi>D</mi><mi>i</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>n</mi><mi>c</mi><msub><mi>e</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mspace width="0.222em"></mspace><mn>1</mn><mspace width="0.222em"></mspace><mo>−</mo><mspace width="0.222em"></mspace><mi mathvariant="normal">r</mi></mrow></semantics></math>, computed between all pairs of participating students <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>i</mi></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>j</mi></semantics></math>. Lower values therefore mean greater similarity. The primary predictor is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>S</mi><mi>o</mi><mi>c</mi><mi>i</mi><mi>a</mi><mi>l</mi><mspace width="0.222em"></mspace><mi>D</mi><mi>i</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>n</mi><mi>c</mi><msub><mi>e</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow></semantics></math>, operationalized as an ordered category of geodesic distance between participant <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>i</mi></semantics></math> and participant <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>j</mi></semantics></math> in the global social network. We controlled for differences in political ideology and religiosity and for gender match. The model is specified as: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>M</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi>l</mi><mspace width="0.222em"></mspace><mi>D</mi><mi>i</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>n</mi><mi>c</mi><msub><mi>e</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mspace width="0.222em"></mspace><msub><mi>β</mi><mn>0</mn></msub></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><msub><mi>β</mi><mn>1</mn></msub><mi>S</mi><mi>o</mi><mi>c</mi><mi>i</mi><mi>a</mi><mi>l</mi><mspace width="0.222em"></mspace><mi>D</mi><mi>i</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>n</mi><mi>c</mi><mi>e</mi></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><msub><mi>β</mi><mn>2</mn></msub><mi>P</mi><mi>o</mi><mi>l</mi><mi>i</mi><mi>t</mi><mi>i</mi><mi>c</mi><mi>a</mi><mi>l</mi><mspace width="0.222em"></mspace><mi>D</mi><mi>i</mi><mi>f</mi><mi>f</mi><mi>e</mi><mi>r</mi><mi>e</mi><mi>n</mi><mi>c</mi><mi>e</mi></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><msub><mi>β</mi><mn>3</mn></msub><mi>R</mi><mi>e</mi><mi>l</mi><mi>i</mi><mi>g</mi><mi>i</mi><mi>o</mi><mi>u</mi><mi>s</mi><mspace width="0.222em"></mspace><mi>D</mi><mi>i</mi><mi>f</mi><mi>f</mi><mi>e</mi><mi>r</mi><mi>e</mi><mi>n</mi><mi>c</mi><mi>e</mi></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><msub><mi>β</mi><mn>4</mn></msub><mi>G</mi><mi>e</mi><mi>n</mi><mi>d</mi><mi>e</mi><mi>r</mi><mi>M</mi><mi>a</mi><mi>t</mi><mi>c</mi><mi>h</mi></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><msub><mi>α</mi><mi>i</mi></msub></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><msub><mi>α</mi><mi>j</mi></msub></mrow></semantics></math> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo form="infix">+</mo><mspace width="0.222em"></mspace><msub><mi>ε</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow></semantics></math>. Crossed random intercepts for both dyad members account for the repeated sampling of individuals across dyads.</p>
+<h5 id="lesen-moral-flocking-deviations-from-the-preregistered-analysis-plan">Deviations from the Preregistered Analysis Plan</h5>
+<p>Not every preregistered analysis could be carried out as specified. We report four deviations, three points on which the preregistration left the choice open, and one addition. Analyses that were not preregistered are labeled as such throughout.</p>
+<p>The first and largest deviation concerned H2. At a sample of <em>N</em> = 112 participants and a network density of 1.7%, the preregistered ERGMs could not be estimated. All four terminated on the degeneracy check of the ergm package, so no goodness-of-fit simulation was carried out. The preregistration specifies no contingency for this case. Because gwesp specifications need larger samples for stable estimation, we fitted a reduced specification that excludes gwesp and models only reciprocity alongside the hypothesized homophily effects. This non-preregistered model converged and therefore carries H2. Two further supplemental non-preregistered analyses accompany it: one bivariate QAP per foundation, and a logistic MRQAP, which we admitted because it accommodates control variables.</p>
+<p>The remaining deviations concern how the preregistered analyses were specified. Second, the preregistered hypothesis and success criterion for H2 name Loyalty, Authority and Purity as the binding foundations and exclude Proportionality from the group comparison. Proportionality is in fact a binding foundation (Atari et al., 2023; Zakharin &amp; Bates, 2026), so the preregistered grouping reflects a drafting error. We therefore contrasted four binding foundations (Proportionality, Loyalty, Authority, Purity) with two individualizing ones (Care, Equality). Third, betweenness centrality was zero-inflated (21.43% of participants had a value of zero), so H4a was estimated on log(betweenness + 1) rather than on the untransformed measure, and its coefficients are on that scale. Fourth, the preregistered comparison of nested ERGMs for ideological confounding was carried out on the corresponding MRQAP models, because the full ERGM specifications degenerated.</p>
+<p>On three points the preregistration named a quantity without fixing its scale: (a) moral typicality is computed on raw subscale scores, for the reason given above; (b) social distance enters E4 as ordered categories, because unreachable dyads have no finite geodesic; and (c) the E4 outcome is moral distance (1 − r), with a Fisher-z similarity specification in the supplement. Low coverage prompted one addition for H4a. Global betweenness is sensitive to missing nodes, and only 33.84% of the cohort participated. We therefore added a non-preregistered sensitivity analysis using ego-betweenness (Everett &amp; Borgatti, 2005), which is computed from each node’s immediate neighborhood and is less exposed to unobserved paths.</p>
+<h5 id="lesen-moral-flocking-statistical-inference-and-multiple-comparisons">Statistical Inference and Multiple Comparisons</h5>
+<p>For our four primary hypotheses (H1–H4), we used a pre-specified alpha level of α = .05 without adjustment, as they represent distinct, a priori theoretical questions (Rothman, 1990). For H3 and H4, we used one-tailed tests given clear directional predictions. Within the ERGM for H2, we applied a Holm–Bonferroni correction to the set of six moral foundation parameters to control for multiple comparisons within that specific analysis (Holm, 1979). For all exploratory analyses, we reported both uncorrected p-values and Benjamini–Hochberg (BH) corrected q-values, with <em>q</em> &lt; .05 considered significant (Benjamini &amp; Hochberg, 1995).</p>
+<h5 id="lesen-moral-flocking-statistical-software">Statistical Software</h5>
+<p>All analyses were conducted in R (Version 4.6.1; R Core Team, 2025). Networks were built and described with igraph (Version 2.3.2; Csárdi et al., 2025) and sna (Version 2.8; Butts, 2024). QAP and MRQAP tests used sna, ERGMs the ergm package (Version 4.12.0; Hunter et al., 2008), centrality regressions base stats with bootstrapping via boot (Version 1.3-32; Canty &amp; Ripley, 2025), dyadic mixed models lme4 (Version 2.0-1; Bates et al., 2015) with lmerTest (Version 3.2-1; Kuznetsova et al., 2017), residual autocorrelation ape (Version 5.8-1; Paradis &amp; Schliep, 2019), and PERMANOVA vegan (Version 2.7-3; Oksanen et al., 2026). Internal consistencies were computed with psych (Version 2.6.3; Revelle, 2026), regression diagnostics with car (Version 3.1-5; Fox &amp; Weisberg, 2019) and DHARMa (Version 0.5.0; Hartig, 2026), and minimum detectable effects with pwr (Version 1.3-0; Champely, 2020). Figures were created with ggplot2 (Version 4.0.3; Wickham, 2016), ggraph (Version 2.2.2; Pedersen, 2025), tidygraph (Version 1.3.1; Pedersen, 2024) and RColorBrewer (Version 1.1-3; Neuwirth, 2022).</p>
+</section>
+<section id="lesen-moral-flocking-results">
+<h3>Results</h3>
+<p>Of the 144 survey responses received, one duplicate was removed and three could not be matched to the cohort roster or were incomplete, leaving 140 cases. Twenty-eight participants (20.0%) failed at least one of the three instructed-response attention checks and were excluded under the preregistered criterion. No further case was lost to invariant responding, non-selective nominating, or missing data. One participant neither gave nor received a nomination, and two reported having used an AI agent; all three were retained (Figure S1). The final sample comprised <em>N</em> = 112 participants out of a cohort of 331, with a network coverage of 33.84%. Participants were on average 20.69 years old (<em>SD</em> = 1.86, range 18–28); 100 identified as female (89.3%), 10 as male (8.9%) and 2 as diverse (1.8%). Party identification was strongly left-leaning, with 51 participants (45.5%) naming Die Linke and 32 (28.6%) Bündnis 90/Die Grünen; none named the AfD.</p>
+<p>Internal consistencies (McDonald’s ω) ranged from .685 for moral relativism (EPQ-5) to .856 for Equality (MFQ-2). The six MFQ-2 subscales fell between .701 (Proportionality) and .856 (Equality). Descriptive statistics and reliabilities for all measures are reported in Table 1. Figure S2 gives the intercorrelations among all measures.</p>
+<p class="paper-label" id="lesen-moral-flocking-table-1"><strong>Table 1</strong></p>
+<p><em>Descriptive Statistics and Internal Consistencies of All Measures</em></p>
+<div class="paper-table-scroll" role="region" tabindex="0" aria-label="Table 1"><table>
+
+<thead>
+<tr>
+<th scope="col">Measure</th>
+<th class="ta-center" scope="col"><em>M</em></th>
+<th class="ta-center" scope="col"><em>SD</em></th>
+<th class="ta-center" scope="col">Min.</th>
+<th class="ta-center" scope="col">Max.</th>
+<th class="ta-center" scope="col">ω</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Age</td>
+<td class="ta-center">20.69</td>
+<td class="ta-center">1.86</td>
+<td class="ta-center">18.00</td>
+<td class="ta-center">28.00</td>
+<td class="ta-center">—</td>
+</tr>
+<tr>
+<td>Care (MFQ-2)</td>
+<td class="ta-center">4.34</td>
+<td class="ta-center">0.49</td>
+<td class="ta-center">3.00</td>
+<td class="ta-center">5.00</td>
+<td class="ta-center">.787</td>
+</tr>
+<tr>
+<td>Equality (MFQ-2)</td>
+<td class="ta-center">3.32</td>
+<td class="ta-center">0.79</td>
+<td class="ta-center">1.33</td>
+<td class="ta-center">4.83</td>
+<td class="ta-center">.856</td>
+</tr>
+<tr>
+<td>Proportionality (MFQ-2)</td>
+<td class="ta-center">4.00</td>
+<td class="ta-center">0.48</td>
+<td class="ta-center">2.67</td>
+<td class="ta-center">5.00</td>
+<td class="ta-center">.701</td>
+</tr>
+<tr>
+<td>Loyalty (MFQ-2)</td>
+<td class="ta-center">2.67</td>
+<td class="ta-center">0.59</td>
+<td class="ta-center">1.50</td>
+<td class="ta-center">4.33</td>
+<td class="ta-center">.722</td>
+</tr>
+<tr>
+<td>Authority (MFQ-2)</td>
+<td class="ta-center">2.81</td>
+<td class="ta-center">0.64</td>
+<td class="ta-center">1.33</td>
+<td class="ta-center">4.33</td>
+<td class="ta-center">.742</td>
+</tr>
+<tr>
+<td>Purity (MFQ-2)</td>
+<td class="ta-center">2.44</td>
+<td class="ta-center">0.68</td>
+<td class="ta-center">1.33</td>
+<td class="ta-center">4.67</td>
+<td class="ta-center">.713</td>
+</tr>
+<tr>
+<td>Political ideology (left–right)</td>
+<td class="ta-center">3.54</td>
+<td class="ta-center">1.21</td>
+<td class="ta-center">2.00</td>
+<td class="ta-center">7.00</td>
+<td class="ta-center">—</td>
+</tr>
+<tr>
+<td>Political ideology (social)</td>
+<td class="ta-center">25.87</td>
+<td class="ta-center">20.06</td>
+<td class="ta-center">0.00</td>
+<td class="ta-center">94.00</td>
+<td class="ta-center">—</td>
+</tr>
+<tr>
+<td>Political ideology (economic)</td>
+<td class="ta-center">28.19</td>
+<td class="ta-center">19.74</td>
+<td class="ta-center">0.00</td>
+<td class="ta-center">84.00</td>
+<td class="ta-center">—</td>
+</tr>
+<tr>
+<td>Religiosity</td>
+<td class="ta-center">34.50</td>
+<td class="ta-center">32.51</td>
+<td class="ta-center">0.00</td>
+<td class="ta-center">100.00</td>
+<td class="ta-center">—</td>
+</tr>
+<tr>
+<td>Extraversion (BFI-2-S)</td>
+<td class="ta-center">3.28</td>
+<td class="ta-center">0.73</td>
+<td class="ta-center">1.50</td>
+<td class="ta-center">4.67</td>
+<td class="ta-center">.804</td>
+</tr>
+<tr>
+<td>Agreeableness (BFI-2-S)</td>
+<td class="ta-center">4.12</td>
+<td class="ta-center">0.52</td>
+<td class="ta-center">2.83</td>
+<td class="ta-center">5.00</td>
+<td class="ta-center">.743</td>
+</tr>
+<tr>
+<td>Need to belong (NBB)</td>
+<td class="ta-center">3.02</td>
+<td class="ta-center">0.52</td>
+<td class="ta-center">1.50</td>
+<td class="ta-center">4.00</td>
+<td class="ta-center">.846</td>
+</tr>
+<tr>
+<td>Moral idealism (EPQ-5)</td>
+<td class="ta-center">4.49</td>
+<td class="ta-center">0.46</td>
+<td class="ta-center">3.00</td>
+<td class="ta-center">5.00</td>
+<td class="ta-center">.770</td>
+</tr>
+<tr>
+<td>Moral relativism (EPQ-5)</td>
+<td class="ta-center">3.20</td>
+<td class="ta-center">0.66</td>
+<td class="ta-center">1.60</td>
+<td class="ta-center">4.80</td>
+<td class="ta-center">.685</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Note. N</em> = 112. Omega (ω) is reported only for multi-item scales. MFQ-2 subscales, BFI-2-S scales and EPQ-5 scales are means of five-point items; NBB is the mean of four-point items; political ideology (left–right) is a ten-point scale; political ideology (social and economic) and religiosity are 0–100 visual analog scales. ω = McDonald’s omega; MFQ-2 = Moral Foundations Questionnaire-2; BFI-2-S = Big Five Inventory-2 Short Form; NBB = Need to Belong Scale; EPQ-5 = Ethics Position Questionnaire-5.</p>
+<h4 id="lesen-moral-flocking-network-descriptives">Network Descriptives</h4>
+<p>Participants made 507 nominations (<em>M</em> = 4.53, <em>SD</em> = 4.01). Across the full cohort of 331 nodes the directed network was sparse (density = .005, reciprocity = .292, transitivity = .229). The induced subgraph of the 112 participants contained 216 directed edges (density = .017, reciprocity = .685, transitivity = .325) and split into 15 components, the largest holding 86 nodes (76.79%). Conditional uniform graph tests showed that both reciprocity and transitivity far exceeded what density-matched random graphs produce (reciprocity: observed .685 vs. expected .017; transitivity: observed .325 vs. expected .023; both <em>p</em> &lt; .001, 1,000 draws), confirming that the network carries structure that tie volume alone cannot produce. Figure 1 shows the network.</p>
+<p class="paper-label" id="lesen-moral-flocking-figure-1"><strong>Figure 1</strong></p>
+<p><em>Social Network of the First-Semester Cohort</em></p>
+<p class="paper-figure"><img src="lesen-moral-flocking-fig1.webp" alt="Figure 1: Social Network of the First-Semester Cohort" width="1600" height="1300" loading="lazy"></p>
+<p>Note. <em>N</em> = 112 participants; 216 directed nominations, drawn as undirected lines for legibility. The largest connected component (86 nodes, 76.79%) appears on the right; the 14 smaller components and unconnected participants are arranged at the upper left. Node area is proportional to the number of nominations received.</p>
+<h4 id="lesen-moral-flocking-confirmatory-analyses">Confirmatory Analyses</h4>
+<h5 id="lesen-moral-flocking-moral-foundation-similarity-and-network-structure-h1">Moral Foundation Similarity and Network Structure (H1)</h5>
+<p>The QAP returned a positive association between the social network and the moral foundation similarity network (<em>r</em> = .026, <em>p</em> = .035, two-tailed, 5,000 permutations; Figure 2). Restricting the analysis to reciprocated social ties gave a slightly stronger estimate (<em>r</em> = .028, <em>p</em> = .023). A logistic MRQAP controlling for gender matching and age difference reproduced the effect (<em>b</em> = 0.35, <em>p</em> = .040), while neither control predicted tie formation (both <em>p</em> ≥ .758). A dyadic generalized linear mixed model likewise supported the association (<em>b</em> = 0.18, <em>SE</em> = 0.09, <em>z</em> = 2.00, <em>p</em> = .045, <em>OR</em> = 1.20, across 6,216 dyads). H1 was therefore supported. The effect is small, because moral foundation similarity shifts the odds of a social tie by roughly a fifth per unit, and the QAP correlation accounts for well under 1% of the variance in tie formation.</p>
+<p class="paper-label" id="lesen-moral-flocking-figure-2"><strong>Figure 2</strong></p>
+<p><em>Observed QAP Correlation Against Its Permutation Null Distribution</em></p>
+<p class="paper-figure"><img src="lesen-moral-flocking-fig2.webp" alt="Figure 2: Observed QAP Correlation Against Its Permutation Null Distribution" width="1600" height="800" loading="lazy"></p>
+<p><em>Note.</em> The histogram shows the distribution of the QAP correlation across 5,000 permutations of the moral foundation similarity network under the null hypothesis of no association; the vertical line marks the observed value.</p>
+<p>Because personality similarity might account for the same social ties, we tested it alongside moral foundation similarity (not preregistered). In a joint MRQAP, moral foundation similarity retained an independent association (<em>b</em> = 0.34, <em>p</em> = .045), as did agreeableness (<em>b</em> = 0.53, <em>p</em> = .016), whereas extraversion did not (<em>b</em> = 0.26, <em>p</em> = .100). The bivariate QAP correlations were of comparable magnitude (<em>r</em> = .023 to .033). Moral homophily therefore held when personality similarity was in the model, and agreeableness performed at least as strongly.</p>
+<h5 id="lesen-moral-flocking-foundation-specific-homophily-h2">Foundation-Specific Homophily (H2)</h5>
+<p>The four nested ERGMs specified in the preregistration degenerated at this network density. We therefore estimated a non-preregistered reduced specification without the gwesp term. That model converged (max |<em>b</em>| = 5.94, max <em>SE</em> = 0.27). It retains reciprocity but no other endogenous structural term, so it does not control for endogenous structure as H2 specifies.</p>
+<p>Of the six foundations, only Authority showed significant homophily (<em>b</em> = −0.32, <em>SE</em> = 0.12, <em>z</em> = −2.69, <em>p</em> = .007, 95% CI [−0.56, −0.09]), and it survived Holm–Bonferroni correction across the six parameters (<em>p</em>(Holm) = .042). Negative absolute-difference parameters indicate homophily, since the more two students diverged in how much they endorsed Authority, the less likely they were to be connected. The remaining five foundations were non-significant (all <em>p</em> ≥ .369; Table 2). The model also recovered strong reciprocity (<em>b</em> = 5.94) against a low baseline tie probability (<em>b</em> = −4.96). Applied to the reduced model, the preregistered group criterion was not met, since the binding foundations did not significantly exceed the individualizing ones on average. That comparison is not the preregistered test, however, because the reduced model omits the endogenous structural terms H2 requires; so H2 remains untested.</p>
+<p class="paper-label" id="lesen-moral-flocking-table-2"><strong>Table 2</strong></p>
+<p><em>Foundation-Specific Homophily: Reduced Exponential Random Graph Model (ERGM)</em></p>
+<div class="paper-table-scroll" role="region" tabindex="0" aria-label="Table 2"><table>
+
+<thead>
+<tr>
+<th scope="col">Moral Foundation</th>
+<th class="ta-center" scope="col">Type</th>
+<th class="ta-right" scope="col"><em>b</em></th>
+<th class="ta-center" scope="col"><em>SE</em></th>
+<th class="ta-center" scope="col">95% CI</th>
+<th class="ta-right" scope="col"><em>z</em></th>
+<th class="ta-center" scope="col"><em>p</em></th>
+<th class="ta-center" scope="col"><em>p</em>(Holm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Care</td>
+<td class="ta-center">Individualizing</td>
+<td class="ta-right">0.04</td>
+<td class="ta-center">0.12</td>
+<td class="ta-center">[−0.19, 0.28]</td>
+<td class="ta-right">0.36</td>
+<td class="ta-center">.717</td>
+<td class="ta-center">1.000</td>
+</tr>
+<tr>
+<td>Equality</td>
+<td class="ta-center">Individualizing</td>
+<td class="ta-right">−0.07</td>
+<td class="ta-center">0.09</td>
+<td class="ta-center">[−0.25, 0.11]</td>
+<td class="ta-right">−0.76</td>
+<td class="ta-center">.450</td>
+<td class="ta-center">1.000</td>
+</tr>
+<tr>
+<td>Proportionality</td>
+<td class="ta-center">Binding</td>
+<td class="ta-right">0.13</td>
+<td class="ta-center">0.14</td>
+<td class="ta-center">[−0.15, 0.40]</td>
+<td class="ta-right">0.90</td>
+<td class="ta-center">.369</td>
+<td class="ta-center">1.000</td>
+</tr>
+<tr>
+<td>Loyalty</td>
+<td class="ta-center">Binding</td>
+<td class="ta-right">−0.02</td>
+<td class="ta-center">0.13</td>
+<td class="ta-center">[−0.26, 0.23]</td>
+<td class="ta-right">−0.12</td>
+<td class="ta-center">.901</td>
+<td class="ta-center">1.000</td>
+</tr>
+<tr>
+<td>Authority</td>
+<td class="ta-center">Binding</td>
+<td class="ta-right">−0.32</td>
+<td class="ta-center">0.12</td>
+<td class="ta-center">[−0.56, −0.09]</td>
+<td class="ta-right">−2.69</td>
+<td class="ta-center">.007</td>
+<td class="ta-center">.042</td>
+</tr>
+<tr>
+<td>Purity</td>
+<td class="ta-center">Binding</td>
+<td class="ta-right">−0.04</td>
+<td class="ta-center">0.10</td>
+<td class="ta-center">[−0.24, 0.15]</td>
+<td class="ta-right">−0.43</td>
+<td class="ta-center">.669</td>
+<td class="ta-center">1.000</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Note. N</em> = 112 participants, 216 directed ties. Coefficients are absolute-difference (absdiff) parameters from the reduced ERGM. The model also contained edges (<em>b</em> = −4.96) and mutual (<em>b</em> = 5.94) terms. Negative coefficients mean that greater dissimilarity lowers the probability of a tie, which is homophily. CI = 95% confidence interval. <em>p</em>(Holm) applies the Holm–Bonferroni correction across the six moral foundation parameters, as preregistered. The four nested models specified in the preregistration degenerated at this network density; the reduced specification reported here was not preregistered (see Deviations).</p>
+<p>At the group level the binding foundations showed the larger mean effect, as predicted, but the difference was not significant (mean |<em>b</em>| = 0.13 versus 0.06, <em>p</em> = .400). The group criterion is weak by construction, since splitting six parameters four against two admits only 15 assignments and the smallest attainable <em>p</em> is therefore .067. That floor does not explain the result, however, because <em>p</em> = .400 is near the middle of the reference distribution, not against it.</p>
+<p>A non-preregistered bivariate QAP per foundation pointed the same way. Authority was the only foundation associated with social tie formation (<em>r</em> = .032, <em>p</em> = .020, two-tailed), and it did not survive Holm–Bonferroni correction across the six tests (<em>p</em>(Holm) = .119). No other foundation approached significance (all <em>p</em> ≥ .210). Full results can be seen in Table S3.</p>
+<h5 id="lesen-moral-flocking-social-integration-and-moral-typicality-h3">Social Integration and Moral Typicality (H3)</h5>
+<p>Degree centrality on the symmetrized global network did not predict how closely a student’s moral foundation profile resembled the cohort mean (<em>b</em> = 0.002, 95% CI [−0.010, 0.015], <em>p</em> = .351, one-tailed, 1,000 bootstrap resamples). H3 was therefore not supported. The result held in two non-preregistered checks: Degree computed on the induced subgraph of participants yielded a near-identical estimate (<em>b</em> = 0.002, <em>p</em> = .372), and excluding the two cases identified by the Bonferroni outlier test left the conclusion unchanged (<em>b</em> = −0.001, <em>p</em> = .521). Residuals showed no network autocorrelation (Moran’s <em>I</em> = −0.10, <em>p</em> = .295). The full test battery is in Table S1. We also ran a non-preregistered test of the reverse direction asking whether moral typicality predicts centrality rather than the other way round. It did not (<em>b</em> = 0.93, <em>p</em> = .642, two-tailed).</p>
+<h5 id="lesen-moral-flocking-ethical-positions-and-network-position-h4">Ethical Positions and Network Position (H4)</h5>
+<p>Moral relativism did not predict betweenness centrality on the global network (<em>b</em> = 0.005, 95% CI [−0.002, 0.011], <em>p</em> = .097, one-tailed bootstrap). Because coverage was low, we added a sensitivity analysis using ego-betweenness. That estimate likewise fell short of significance (<em>b</em> = 0.21, <em>p</em> = .058). Because both tests point the same way, the low-coverage check did not change the conclusion. The conclusion also survived two non-preregistered checks, one excluding influential cases (<em>b</em> = 0.003, <em>p</em> = .163) and one adding component size, on which betweenness depends mechanically (<em>b</em> = 0.004, <em>p</em> = .110). Residuals were free of network autocorrelation (Moran’s <em>I</em> = 0.06, <em>p</em> = .445). The model violated linearity, however (RESET <em>p</em> &lt; .001; see Table S1), and bootstrapping did not remedy that, so the estimate may be biased by functional misspecification. H4a was therefore not supported.</p>
+<p>Moral idealism did not predict the local clustering coefficient either (<em>b</em> = 0.000, 95% CI [−0.248, 0.213], <em>p</em> = .507, <em>n</em> = 78). The residuals here carried substantial network autocorrelation (Moran’s <em>I</em> = 0.43, <em>p</em> &lt; .001), which biases the standard errors beyond what bootstrapping repairs. We therefore did not treat this model as a test of H4b and report it as exploratory; the question needs network-autocorrelation models.</p>
+<h5 id="lesen-moral-flocking-minimum-detectable-effects">Minimum Detectable Effects</h5>
+<p>Given the realized sample, the models could detect effects of <em>f</em>² = .09 (H3, <em>r</em> = .287), <em>f</em>² = .10 (H4a, <em>r</em> = .298) and <em>f</em>² = .14 (H4b, <em>r</em> = .353) with 80% power at α = .05, one-tailed. These are minimum detectable effects for the omnibus F test of each regression, computed with the pwr package (Champely, 2020) from the model degrees of freedom (u = 4, 5 and 5; v = 107, 106 and 72). For H3 and H4a these bounds rule out medium-to-large associations but leave small ones open. H1 was estimated across 6,216 dyads, not 112 participants, so the dyadic tests reach far smaller effects, and the person-level and dyadic effect sizes are not on a common scale.</p>
+<h4 id="lesen-moral-flocking-exploratory-analyses-1">Exploratory Analyses</h4>
+<p>Louvain community detection (E1) partitioned the induced social subgraph into 24 communities with high modularity (<em>Q</em> = .775), well above a degree-preserving null (null <em>M</em> = .611, <em>SD</em> = .014, <em>p</em> &lt; .001, 5,000 rewirings). Communities differed in their average moral foundation profiles (<em>F</em>(23, 88) = 1.50, <em>R</em>² = .281, <em>p</em> = .007, <em>q</em>(BH) = .037; PERMANOVA, 9,999 permutations; see Figure S3). This finding needs a caveat, because multivariate dispersion also differed across communities (<em>F</em>(23, 88) = 2.55, <em>p</em> = .002), so the PERMANOVA result cannot be attributed to differences in location alone. The partition is also fine-grained, with nine of the 24 communities being singletons, which inflates R². The partition itself was robust, since Leiden recovered 23 communities with the same modularity (<em>Q</em> = .776) and high agreement with Louvain (adjusted Rand index = .828, NMI = .940), and reproduced the profile difference (<em>F</em>(22, 89) = 1.54, <em>p</em> = .005; see Table S2). Communities detected in the moral foundation similarity network, by contrast, did not correspond to social communities (NMI = .164 vs. null <em>M</em> = .146, <em>p</em> = .171, at a 20% edge threshold; likewise at 15% and 25%).</p>
+<p>To gauge ideological confounding (E2), we added political ideology and religiosity to the foundation-level MRQAP models. The controls changed the coefficients inconsistently, from a 38% reduction (Purity) to sign-flipping increases where the baseline coefficient was near zero (Equality). As the one foundation with a significant effect, Authority was essentially unchanged (−3.25%). This analysis is descriptive and carries no significance test. Both models are given in Table S4. A non-preregistered categorical control for party identification showed the same picture. Party matching did not predict social tie formation and left the Authority coefficient relatively unchanged (see Table S5).</p>
+<p>Median splits (E3) on extraversion, agreeableness and need to belong produced no subgroup differences in moral homophily (all Fisher’s <em>z</em> ≤ 0.17, <em>p</em> ≥ .869). The subgroup tests that entered the Benjamini–Hochberg correction were likewise non-significant (all <em>q</em>(BH) = .168). Modeling the same moderation continuously, a non-preregistered approach that avoids the power loss of dichotomization, also produced no interaction (smallest <em>p</em> = .094 for extraversion, <em>q</em>(BH) = .281).</p>
+<p>Moral foundation similarity did not decay with geodesic distance (E4). In the IS-RSA linear mixed model with crossed random effects for both dyad members, distance did not predict moral foundation similarity (<em>b</em> = −0.01, <em>p</em> = .502). Non-preregistered non-parametric tests agreed (Kruskal–Wallis <em>H</em> = 5.40, <em>p</em> = .145; permuted Spearman <em>r</em>s = .014, <em>p</em> = .144, <em>q</em>(BH) = .168). Directly tied dyads were slightly more similar (<em>M</em> = 0.92, <em>SD</em> = 0.51, on a distance metric where lower means more similar) than two-step (<em>M</em> = 1.03, <em>SD</em> = 0.50) or more distant dyads (<em>M</em> = 1.01, <em>SD</em> = 0.49), but the trend was not significant (see Figure S4). Dyads in different components are reported in Table S6.</p>
+<p>Across the five exploratory tests entering the Benjamini–Hochberg correction (E1, the three E3 traits, and the E4 distance trend), only the E1 community difference remained significant (<em>q</em> = .037).</p>
+</section>
+<section id="lesen-moral-flocking-discussion">
+<h3>Discussion</h3>
+<p>This study asked whether shared moral foundations shape who forms social ties with whom, in a university student cohort whose social ties were still forming. Four findings emerged. First, moral foundation similarity was significantly associated with social tie formation (H1), but the association was small and no stronger than with personality similarity. Second, foundation-specific homophily could not be tested as preregistered (H2), because the models that would have controlled endogenous structure were not estimable; in the reduced model the binding foundations did not stand apart from the individualizing ones, although Authority showed a significant effect on its own for predicting tie formation. Third, neither degree centrality nor betweenness was related to a student’s moral foundation profile, the endorsement pattern across the six foundations (H3 and H4a), which at this coverage and sample size cannot be distinguished from effects too small to detect, and the local clustering model (H4b) could not be evaluated at all. Fourth and finally, the communities that emerged in the social network differed in their average moral foundation profiles, though a concurrent difference in dispersion complicates that reading.</p>
+<p>Support for H1 does not rest on a single test. Three analyses that handle dyadic non-independence in different ways, together with a sensitivity check restricted to reciprocated ties, yielded the same conclusion. All four analyze the same dyads, so their agreement shows robustness to modelling choices, not magnitude. The association accounts for a small fraction of the variance in social tie formation, and moral foundation similarity was associated with ties about as strongly as similarity in agreeableness, an established predictor of social ties (Tov et al., 2016).</p>
+<p>Among the six moral foundations, only Authority showed homophily that survived Holm–Bonferroni correction (H2). We had expected Purity, which predicts social distance more strongly than other moral concerns (Dehghani et al., 2016), though Purity is also the concern most readily traced in language (Kennedy et al., 2021). The Authority result is nonetheless theoretically legible. Authority concerns respect for social hierarchies and rules (Atari et al., 2023), and it is among the foundations most closely tied to political ideology (Graham et al., 2009; Hatemi et al., 2019). Similarity in Authority may therefore track ideological similarity. In the present sample, Authority correlated strongly with political ideology (left–right; see Figure S2). Adding political ideology as a composite of this item and the social and economic orientations, together with religiosity and party identification, left the Authority coefficient almost unchanged in both cases (Tables S4 and S5). The effect is therefore not a by-product of ideological similarity.</p>
+<p>Where a student stood in the network was unrelated to their moral foundation profile (H3 and H4a). Neither the number of connections nor brokerage between otherwise disconnected parts predicted moral typicality or moral relativism, and a test of the reverse direction found nothing either. The model for moral idealism and local clustering (H4b) carried too much residual autocorrelation to be evaluated. H3 in particular derives from a process (normative pressure acting over time) that a single cross-section cannot observe. Two readings are available, and the data do not distinguish them. On the one hand, structural position may genuinely be independent of moral foundation endorsements. On the other hand, the effects may simply be smaller than this design could detect. At this sample size the person-level models could reliably identify only medium-to-large associations, so small ones remain entirely open.</p>
+<p>Exploratory community detection in the social network revealed that communities differed in their average moral foundation profiles, and the partition was stable across two detection algorithms and far denser than a degree-preserving null. But multivariate dispersion also differed across communities, so the difference cannot be attributed to location alone. A test of group centroids is sensitive to communities being more or less morally heterogeneous. Two further results temper any strong reading. Communities detected in the moral foundation similarity network did not correspond to the social communities, and moral foundation similarity did not decay with social distance. Moral and social structure overlap in this cohort without coinciding. Neither extraversion, agreeableness nor need to belong changed how strongly moral foundation similarity related to social ties, whether entered as median splits or as continuous interactions. Which individual differences shape the strength of moral homophily therefore remains open.</p>
+<h4 id="lesen-moral-flocking-limitations">Limitations</h4>
+<p>The primary limitation of this study is network coverage. Only about a third of the cohort participated, far short of our preregistered target and below the 60% commonly recommended for inference in bounded networks (Borgatti et al., 2024). The full-roster design mitigates this for social tie presence, since non-participants could still be nominated and remain on the observed paths, but it cannot repair centrality estimation. The dyadic tests are less affected, because every pair of participants could report a tie in either direction. Betweenness is most affected, because a path through an unobserved node is invisible, so brokerage is underestimated for exactly those students whose contacts did not take part (Borgatti et al., 2006). The ego-betweenness sensitivity analysis was added for this reason and agreed with the global measure. Nonetheless, this has limited weight, because both measures are computed on the same incomplete graph.</p>
+<p>Three further constraints qualify the conclusions. First, the design is cross-sectional, so selection and social influence cannot be separated. Whether morally similar students seek each other out, or whether friends converge over time is not identifiable here. Tracking a cohort across its first year can separate the two, as recent longitudinal network research shows (Shin et al., 2026). Second, physical proximity was not measured, and among first-semester students it is a strong and well-documented determinant of friendship—seating position alone predicts tie formation in cohorts of this kind (Back et al., 2008)—so an unmeasured propinquity structure may underlie part of the observed moral homophily. Third, moral foundation similarity was operationalized as the correlation between participants’ moral foundation profiles, which captures the relative pattern across foundations but not the level of endorsement; H2 and E4 used absolute differences instead.</p>
+<p>We expect the findings to apply to nascent, bounded, co-present peer networks of the kind studied here: a single first-semester cohort at one German university, surveyed roughly three months after enrollment, predominantly female, young, skewed toward the political left, and self-selected into participation. Whether moral foundation similarity organizes social ties more strongly where moral positions are more polarized, where membership is chosen rather than assigned, or where relationships have consolidated longer remains an open question. The Authority result is bounded by the sample’s political ideological range, which spans only 2 to 7 on a ten-point left–right scale. Restriction of this kind weakens an association, so the estimate is conservative. We would not generalize these estimates to established networks, to occupational or online communities, or to cultural contexts in which the binding foundations carry different social meaning (Atari et al., 2023).</p>
+<h4 id="lesen-moral-flocking-implications-and-future-directions">Implications and Future Directions</h4>
+<p>The design implications follow from the limitations. Separating selection from influence requires repeated measurement of the same cohort, which stochastic actor-oriented models are designed to analyze (Snijders et al., 2010), an approach that would also let moral convergence be observed rather than inferred. Raising coverage matters more than raising sample size, because cohorts of this size are less robust to missing respondents than large networks, so the effort belongs in recruiting the last few participants rather than a larger cohort (Smith &amp; Moody, 2013). Recording propinquity—seating, course allocation, shared timetables—would let researchers ask whether moral homophily survives adjustment for opportunity. Measuring moral judgment more concretely, with vignettes rather than the abstract endorsement the MFQ-2 captures (Clifford et al., 2015), would show whether concrete judgments predict tie formation better than abstract norms. Running the same design in a non-student cohort, such as a sports club, would test whether the pattern holds outside a university setting. Finally, Authority-specific homophily deserves a study designed for it, with the foundation named in advance and a sample large enough to estimate a single parameter precisely.</p>
+<p>Taken together, the results put a quantitative bound on moral homophily in newly forming offline networks. In a cohort still forming its first social ties, shared moral foundations were detectably but weakly related to who formed ties with whom, and they were not more consequential than shared personality. Neither stronger claim could be established, since foundation-specific homophily was not testable as preregistered (H2) and the moral foundation profile did not predict structural position (H3 and H4). A full-roster design, three convergent treatments of dyadic dependence, and reported minimum detectable effects mark where moral homophily is, and is not, detectable in networks that are just taking shape.</p>
+</section>
+<section id="lesen-moral-flocking-references">
+<h3>References</h3>
+<p class="paper-ref">Anderson, M. J., &amp; Walsh, D. C. I. (2013). PERMANOVA, ANOSIM, and the Mantel test in the face of heterogeneous dispersions: What null hypothesis are you testing? <em>Ecological Monographs</em>, <em>83</em>(4), 557–574. <a href="https://doi.org/10.1890/12-2010.1" target="_blank" rel="noopener">https://doi.org/10.1890/12-2010.1</a></p>
+<p class="paper-ref">Atari, M., Haidt, J., Graham, J., Koleva, S., Stevens, S. T., &amp; Dehghani, M. (2023). Morality beyond the WEIRD: How the nomological network of morality varies across cultures. <em>Journal of Personality and Social Psychology</em>, <em>125</em>(5), 1157–1188. <a href="https://doi.org/10.1037/pspp0000470" target="_blank" rel="noopener">https://doi.org/10.1037/pspp0000470</a></p>
+<p class="paper-ref">Back, M. D., Schmukle, S. C., &amp; Egloff, B. (2008). Becoming friends by chance. <em>Psychological Science</em>, <em>19</em>(5), 439–440. <a href="https://doi.org/10.1111/j.1467-9280.2008.02106.x" target="_blank" rel="noopener">https://doi.org/10.1111/j.1467-9280.2008.02106.x</a></p>
+<p class="paper-ref">Bates, D., Maechler, M., Bolker, B., &amp; Walker, S. (2015). Fitting linear mixed-effects models using lme4. <em>Journal of Statistical Software</em>, <em>67</em>(1), 1–48. <a href="https://doi.org/10.18637/jss.v067.i01" target="_blank" rel="noopener">https://doi.org/10.18637/jss.v067.i01</a></p>
+<p class="paper-ref">Baumeister, R. F., &amp; Leary, M. R. (1995). The need to belong: Desire for interpersonal attachments as a fundamental human motivation. <em>Psychological Bulletin</em>, <em>117</em>(3), 497–529. <a href="https://doi.org/10.1037/0033-2909.117.3.497" target="_blank" rel="noopener">https://doi.org/10.1037/0033-2909.117.3.497</a></p>
+<p class="paper-ref">Benjamini, Y., &amp; Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. <em>Journal of the Royal Statistical Society: Series B (Methodological)</em>, <em>57</em>(1), 289–300. <a href="https://doi.org/10.1111/j.2517-6161.1995.tb02031.x" target="_blank" rel="noopener">https://doi.org/10.1111/j.2517-6161.1995.tb02031.x</a></p>
+<p class="paper-ref">Bhargava, P., Chen, D. L., Sutter, M., &amp; Terrier, C. (2023). <em>Homophily and transmission of behavioral traits in social networks</em> (SSRN Scholarly Paper No. 4410254). Social Science Research Network. <a href="https://doi.org/10.2139/ssrn.4410254" target="_blank" rel="noopener">https://doi.org/10.2139/ssrn.4410254</a></p>
+<p class="paper-ref">Block, P. (2015). Reciprocity, transitivity, and the mysterious three-cycle. <em>Social Networks</em>, <em>40</em>, 163–173. <a href="https://doi.org/10.1016/j.socnet.2014.10.005" target="_blank" rel="noopener">https://doi.org/10.1016/j.socnet.2014.10.005</a></p>
+<p class="paper-ref">Block, P., &amp; Grund, T. (2014). Multidimensional homophily in friendship networks. <em>Network Science</em>, <em>2</em>(2), 189–212. <a href="https://doi.org/10.1017/nws.2014.17" target="_blank" rel="noopener">https://doi.org/10.1017/nws.2014.17</a></p>
+<p class="paper-ref">Blondel, V. D., Guillaume, J.-L., Lambiotte, R., &amp; Lefebvre, E. (2008). Fast unfolding of communities in large networks. <em>Journal of Statistical Mechanics: Theory and Experiment</em>, <em>2008</em>(10), P10008. <a href="https://doi.org/10.1088/1742-5468/2008/10/P10008" target="_blank" rel="noopener">https://doi.org/10.1088/1742-5468/2008/10/P10008</a></p>
+<p class="paper-ref">Borgatti, S. P., Carley, K. M., &amp; Krackhardt, D. (2006). On the robustness of centrality measures under conditions of imperfect data. <em>Social Networks</em>, <em>28</em>(2), 124–136. <a href="https://doi.org/10.1016/j.socnet.2005.05.001" target="_blank" rel="noopener">https://doi.org/10.1016/j.socnet.2005.05.001</a></p>
+<p class="paper-ref">Borgatti, S. P., Everett, M. G., Johnson, J. C., &amp; Agneessens, F. (2024). <em>Analyzing social networks</em> (3rd ed.). SAGE Publications Ltd.</p>
+<p class="paper-ref">Borsboom, D., Deserno, M. K., Rhemtulla, M., Epskamp, S., Fried, E. I., McNally, R. J., Robinaugh, D. J., Perugini, M., Dalege, J., Costantini, G., Isvoranu, A.-M., Wysocki, A. C., Van Borkulo, C. D., Van Bork, R., &amp; Waldorp, L. J. (2021). Network analysis of multivariate data in psychological science. <em>Nature Reviews Methods Primers</em>, <em>1</em>(1), 58. <a href="https://doi.org/10.1038/s43586-021-00055-w" target="_blank" rel="noopener">https://doi.org/10.1038/s43586-021-00055-w</a></p>
+<p class="paper-ref">Brady, W. J., Wills, J. A., Jost, J. T., Tucker, J. A., &amp; Van Bavel, J. J. (2017). Emotion shapes the diffusion of moralized content in social networks. <em>Proceedings of the National Academy of Sciences</em>, <em>114</em>(28), 7313–7318. <a href="https://doi.org/10.1073/pnas.1618923114" target="_blank" rel="noopener">https://doi.org/10.1073/pnas.1618923114</a></p>
+<p class="paper-ref">Bruchmann, K., Koopmann-Holm, B., &amp; Scherer, A. (2018). Seeing beyond political affiliations: The mediating role of perceived moral foundations on the partisan similarity-liking effect. <em>PLOS ONE</em>, <em>13</em>(8), e0202101. <a href="https://doi.org/10.1371/journal.pone.0202101" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pone.0202101</a></p>
+<p class="paper-ref">Butts, C. T. (2024). <em>sna: Tools for social network analysis</em> (Version 2.8) [Computer software]. <a href="https://CRAN.R-project.org/package=sna" target="_blank" rel="noopener">https://CRAN.R-project.org/package=sna</a></p>
+<p class="paper-ref">Canty, A., &amp; Ripley, B. (2025). <em>boot: Bootstrap functions</em> (Version 1.3-32) [Computer software]. <a href="https://doi.org/10.32614/CRAN.package.boot" target="_blank" rel="noopener">https://doi.org/10.32614/CRAN.package.boot</a></p>
+<p class="paper-ref">Champely, S. (2020). <em>pwr: Basic functions for power analysis</em> (Version 1.3-0) [Computer software]. <a href="https://github.com/heliosdrm/pwr" target="_blank" rel="noopener">https://github.com/heliosdrm/pwr</a></p>
+<p class="paper-ref">Chen, G., Taylor, P. A., Shin, Y.-W., Reynolds, R. C., &amp; Cox, R. W. (2017). Untangling the relatedness among correlations, Part II: Inter-subject correlation group analysis through linear mixed-effects modeling. <em>NeuroImage</em>, <em>147</em>, 825–840. <a href="https://doi.org/10.1016/j.neuroimage.2016.08.029" target="_blank" rel="noopener">https://doi.org/10.1016/j.neuroimage.2016.08.029</a></p>
+<p class="paper-ref">Clifford, S., Iyengar, V., Cabeza, R., &amp; Sinnott-Armstrong, W. (2015). Moral foundations vignettes: A standardized stimulus database of scenarios based on moral foundations theory. <em>Behavior Research Methods</em>, <em>47</em>(4), 1178–1198. <a href="https://doi.org/10.3758/s13428-014-0551-2" target="_blank" rel="noopener">https://doi.org/10.3758/s13428-014-0551-2</a></p>
+<p class="paper-ref">Csárdi, G., Nepusz, T., Müller, K., Horvát, S., Traag, V., Zanini, F., &amp; Noom, D. (2025). <em>igraph for R: R interface of the igraph library for graph theory and network analysis</em> (Version 2.3.2) [Computer software]. Zenodo. <a href="https://doi.org/10.5281/ZENODO.7682609" target="_blank" rel="noopener">https://doi.org/10.5281/ZENODO.7682609</a></p>
+<p class="paper-ref">Decety, J. (2024). The power of moral conviction: How it catalyzes dogmatism, intolerance, and violence. <em>Proceedings of the Paris Institute for Advanced Study</em>, <em>22</em>. <a href="https://doi.org/10.5281/zenodo.11001100" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.11001100</a></p>
+<p class="paper-ref">Dehghani, M., Johnson, K., Hoover, J., Sagi, E., Garten, J., Parmar, N. J., Vaisey, S., Iliev, R., &amp; Graham, J. (2016). Purity homophily in social networks. <em>Journal of Experimental Psychology: General</em>, <em>145</em>(3), 366–375. <a href="https://doi.org/10.1037/xge0000139" target="_blank" rel="noopener">https://doi.org/10.1037/xge0000139</a></p>
+<p class="paper-ref">DeScioli, P., &amp; Kurzban, R. (2009). Mysteries of morality. <em>Cognition</em>, <em>112</em>(2), 281–299. <a href="https://doi.org/10.1016/j.cognition.2009.05.008" target="_blank" rel="noopener">https://doi.org/10.1016/j.cognition.2009.05.008</a></p>
+<p class="paper-ref">DeScioli, P., &amp; Kurzban, R. (2013). A solution to the mysteries of morality. <em>Psychological Bulletin</em>, <em>139</em>(2), 477–496. <a href="https://doi.org/10.1037/a0029065" target="_blank" rel="noopener">https://doi.org/10.1037/a0029065</a></p>
+<p class="paper-ref">Everett, M., &amp; Borgatti, S. P. (2005). Ego network betweenness. <em>Social Networks</em>, <em>27</em>(1), 31–38. <a href="https://doi.org/10.1016/j.socnet.2004.11.007" target="_blank" rel="noopener">https://doi.org/10.1016/j.socnet.2004.11.007</a></p>
+<p class="paper-ref">Flora, D. B. (2020). Your coefficient alpha is probably wrong, but which coefficient omega is right? A tutorial on using R to obtain better reliability estimates. <em>Advances in Methods and Practices in Psychological Science</em>, <em>3</em>(4), 484–501. <a href="https://doi.org/10.1177/2515245920951747" target="_blank" rel="noopener">https://doi.org/10.1177/2515245920951747</a></p>
+<p class="paper-ref">Forsyth, D. R. (1980). A taxonomy of ethical ideologies. <em>Journal of Personality and Social Psychology</em>, <em>39</em>(1), 175–184. <a href="https://doi.org/10.1037/0022-3514.39.1.175" target="_blank" rel="noopener">https://doi.org/10.1037/0022-3514.39.1.175</a></p>
+<p class="paper-ref">Fox, J., &amp; Weisberg, S. (2019). <em>An R companion to applied regression</em> (3rd ed.). Sage. <a href="https://www.john-fox.ca/Companion/" target="_blank" rel="noopener">https://www.john-fox.ca/Companion/</a></p>
+<p class="paper-ref">Friedkin, N. E., &amp; Johnsen, E. C. (2011). <em>Social influence network theory: A sociological examination of small group dynamics</em> (1st ed.). Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511976735" target="_blank" rel="noopener">https://doi.org/10.1017/CBO9780511976735</a></p>
+<p class="paper-ref">Furr, R. M. (2008). A framework for profile similarity: Integrating similarity, normativeness, and distinctiveness. <em>Journal of Personality</em>, <em>76</em>(5), 1267–1316. <a href="https://doi.org/10.1111/j.1467-6494.2008.00521.x" target="_blank" rel="noopener">https://doi.org/10.1111/j.1467-6494.2008.00521.x</a></p>
+<p class="paper-ref">Graham, J., &amp; Haidt, J. (2010). Beyond beliefs: Religions bind individuals into moral communities. <em>Personality and Social Psychology Review</em>, <em>14</em>(1), 140–150. <a href="https://doi.org/10.1177/1088868309353415" target="_blank" rel="noopener">https://doi.org/10.1177/1088868309353415</a></p>
+<p class="paper-ref">Graham, J., Haidt, J., Koleva, S., Motyl, M., Iyer, R., Wojcik, S. P., &amp; Ditto, P. H. (2013). Moral foundations theory. In <em>Advances in Experimental Social Psychology</em> (Vol. 47, pp. 55–130). Academic Press. <a href="https://doi.org/10.1016/B978-0-12-407236-7.00002-4" target="_blank" rel="noopener">https://doi.org/10.1016/B978-0-12-407236-7.00002-4</a></p>
+<p class="paper-ref">Graham, J., Haidt, J., &amp; Nosek, B. A. (2009). Liberals and conservatives rely on different sets of moral foundations. <em>Journal of Personality and Social Psychology</em>, <em>96</em>(5), 1029–1046. <a href="https://doi.org/10.1037/a0015141" target="_blank" rel="noopener">https://doi.org/10.1037/a0015141</a></p>
+<p class="paper-ref">Haidt, J. (2007). The new synthesis in moral psychology. <em>Science</em>, <em>316</em>(5827), 998–1002. <a href="https://doi.org/10.1126/science.1137651" target="_blank" rel="noopener">https://doi.org/10.1126/science.1137651</a></p>
+<p class="paper-ref">Harper, C. A., &amp; Rhodes, D. (2021). Reanalysing the factor structure of the Moral Foundations Questionnaire. <em>British Journal of Social Psychology</em>, <em>60</em>(4), 1303–1329. <a href="https://doi.org/10.1111/bjso.12452" target="_blank" rel="noopener">https://doi.org/10.1111/bjso.12452</a></p>
+<p class="paper-ref">Hartig, F. (2026). <em>DHARMa: Residual diagnostics for hierarchical (multi-level / mixed) regression models</em> (Version 0.5.0) [Computer software]. <a href="https://github.com/florianhartig/dharma" target="_blank" rel="noopener">https://github.com/florianhartig/dharma</a></p>
+<p class="paper-ref">Hatemi, P. K., Crabtree, C., &amp; Smith, K. B. (2019). Ideology justifies morality: Political beliefs predict moral foundations. <em>American Journal of Political Science</em>, <em>63</em>(4), 788–806. <a href="https://doi.org/10.1111/ajps.12448" target="_blank" rel="noopener">https://doi.org/10.1111/ajps.12448</a></p>
+<p class="paper-ref">Higgins, E. T. (2019). <em>Shared reality: What makes us strong and tears us apart</em>. Oxford University Press.</p>
+<p class="paper-ref">Holm, S. (1979). A simple sequentially rejective multiple test procedure. <em>Scandinavian Journal of Statistics</em>, <em>6</em>(2), 65–70.</p>
+<p class="paper-ref">Hoover, J., Atari, M., Mostafazadeh Davani, A., Kennedy, B., Portillo-Wightman, G., Yeh, L., &amp; Dehghani, M. (2021). Investigating the role of group-based morality in extreme behavioral expressions of prejudice. <em>Nature Communications</em>, <em>12</em>(1), 4585. <a href="https://doi.org/10.1038/s41467-021-24786-2" target="_blank" rel="noopener">https://doi.org/10.1038/s41467-021-24786-2</a></p>
+<p class="paper-ref">Hopp, F. R., Amir, O., Fisher, J. T., Grafton, S., Sinnott-Armstrong, W., &amp; Weber, R. (2023). Moral foundations elicit shared and dissociable cortical activation modulated by political ideology. <em>Nature Human Behaviour</em>, <em>7</em>(12), 2182–2198. <a href="https://doi.org/10.1038/s41562-023-01693-8" target="_blank" rel="noopener">https://doi.org/10.1038/s41562-023-01693-8</a></p>
+<p class="paper-ref">Hunter, D. R., Handcock, M. S., Butts, C. T., Goodreau, S. M., &amp; Morris, M. (2008). ergm: A package to fit, simulate and diagnose exponential-family models for networks. <em>Journal of Statistical Software</em>, <em>24</em>(3). <a href="https://doi.org/10.18637/jss.v024.i03" target="_blank" rel="noopener">https://doi.org/10.18637/jss.v024.i03</a></p>
+<p class="paper-ref">Iurino, K., &amp; Saucier, G. (2020). Testing measurement invariance of the Moral Foundations Questionnaire across 27 countries. <em>Assessment</em>, <em>27</em>(2), 365–372. <a href="https://doi.org/10.1177/1073191118817916" target="_blank" rel="noopener">https://doi.org/10.1177/1073191118817916</a></p>
+<p class="paper-ref">Kasahara, I., &amp; Karasawa, M. (2025). Impact of moral conviction on social networking: Roles of seeking cognitive consistency and shared reality in opinion homophily. <em>Asian Journal of Social Psychology</em>, <em>28</em>(1), e12677. <a href="https://doi.org/10.1111/ajsp.12677" target="_blank" rel="noopener">https://doi.org/10.1111/ajsp.12677</a></p>
+<p class="paper-ref">Kennedy, B., Atari, M., Mostafazadeh Davani, A., Hoover, J., Omrani, A., Graham, J., &amp; Dehghani, M. (2021). Moral concerns are differentially observable in language. <em>Cognition</em>, <em>212</em>, 104696. <a href="https://doi.org/10.1016/j.cognition.2021.104696" target="_blank" rel="noopener">https://doi.org/10.1016/j.cognition.2021.104696</a></p>
+<p class="paper-ref">Kossinets, G., &amp; Watts, D. J. (2009). Origins of homophily in an evolving social network. <em>American Journal of Sociology</em>, <em>115</em>(2), 405–450. <a href="https://doi.org/10.1086/599247" target="_blank" rel="noopener">https://doi.org/10.1086/599247</a></p>
+<p class="paper-ref">Krackhardt, D. (1988). Predicting with networks: Nonparametric multiple regression analysis of dyadic data. <em>Social Networks</em>, <em>10</em>(4), 359–381. <a href="https://doi.org/10.1016/0378-8733(88)90004-4" target="_blank" rel="noopener">https://doi.org/10.1016/0378-8733(88)90004-4</a></p>
+<p class="paper-ref">Kuznetsova, A., Brockhoff, P. B., &amp; Christensen, R. H. B. (2017). lmerTest package: Tests in linear mixed effects models. <em>Journal of Statistical Software</em>, <em>82</em>(13), 1–26. <a href="https://doi.org/10.18637/jss.v082.i13" target="_blank" rel="noopener">https://doi.org/10.18637/jss.v082.i13</a></p>
+<p class="paper-ref">Leiner, D. J. (2019). Too fast, too straight, too weird: Non-reactive indicators for meaningless data in internet surveys. <em>Survey Research Methods</em>, <em>13</em>(3), 229–248. <a href="https://doi.org/10.18148/srm/2019.v13i3.7403" target="_blank" rel="noopener">https://doi.org/10.18148/srm/2019.v13i3.7403</a></p>
+<p class="paper-ref">Lepri, B., Staiano, J., Shmueli, E., Pianesi, F., &amp; Pentland, A. (2016). The role of personality in shaping social networks and mediating behavioral change. <em>User Modeling and User-Adapted Interaction</em>, <em>26</em>(2), 143–175. <a href="https://doi.org/10.1007/s11257-016-9173-y" target="_blank" rel="noopener">https://doi.org/10.1007/s11257-016-9173-y</a></p>
+<p class="paper-ref">Lusher, D., Robins, G., &amp; Koskinen, J. (Eds.). (2013). <em>Exponential random graph models for social networks: Theory, methods, and applications</em>. Cambridge University Press.</p>
+<p class="paper-ref">Matthews, N. L., Bayer, J. B., Sude, D., &amp; Sowden, W. J. (2023). How moral adaptability relates to communication and friendship with morally dissimilar others. <em>Communication Monographs</em>, <em>90</em>(4), 499–521. <a href="https://doi.org/10.1080/03637751.2023.2231519" target="_blank" rel="noopener">https://doi.org/10.1080/03637751.2023.2231519</a></p>
+<p class="paper-ref">McPherson, M., Smith-Lovin, L., &amp; Cook, J. M. (2001). Birds of a feather: Homophily in social networks. <em>Annual Review of Sociology</em>, <em>27</em>, 415–444. <a href="https://doi.org/10.1146/annurev.soc.27.1.415" target="_blank" rel="noopener">https://doi.org/10.1146/annurev.soc.27.1.415</a></p>
+<p class="paper-ref">Mepham, K., Vörös, A., &amp; Stadtfeld, C. (2025). Network polarization: The study of political attitudes and social ties as dynamic multilevel networks. <em>Network Science</em>, <em>13</em>, e7. <a href="https://doi.org/10.1017/nws.2025.2" target="_blank" rel="noopener">https://doi.org/10.1017/nws.2025.2</a></p>
+<p class="paper-ref">Musa, N. S., Müller, S. M., &amp; Hopp, F. R. (2026). Validation of the Moral Foundations Questionnaire-2 (MFQ-2) in Germany: Psychometric properties and associations with political ideology, religiosity, and personality. <em>PLOS ONE</em>, <em>21</em>(3), e0345599. <a href="https://doi.org/10.1371/journal.pone.0345599" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pone.0345599</a></p>
+<p class="paper-ref">Neuwirth, E. (2022). <em>RColorBrewer: ColorBrewer palettes</em> (Version 1.1-3) [Computer software]. <a href="https://doi.org/10.32614/CRAN.package.RColorBrewer" target="_blank" rel="noopener">https://doi.org/10.32614/CRAN.package.RColorBrewer</a></p>
+<p class="paper-ref">O’Boyle, E. H., &amp; Forsyth, D. R. (2021). Individual differences in ethics positions: The EPQ-5. <em>PLOS ONE</em>, <em>16</em>(6), e0251989. <a href="https://doi.org/10.1371/journal.pone.0251989" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pone.0251989</a></p>
+<p class="paper-ref">Oksanen, J., Simpson, G. L., Blanchet, F. G., Kindt, R., Legendre, P., Minchin, P. R., O’Hara, R. B., Solymos, P., Stevens, M. H. H., Szoecs, E., Wagner, H., Barbour, M., Bedward, M., Bolker, B., Borcard, D., Borman, T., Carvalho, G., Chirico, M., Caceres, M. D., … Weedon, J. (2026). <em>vegan: Community ecology package</em> (Version 2.7-3) [Computer software]. <a href="https://vegandevs.github.io/vegan/" target="_blank" rel="noopener">https://vegandevs.github.io/vegan/</a></p>
+<p class="paper-ref">Paradis, E., &amp; Schliep, K. (2019). ape 5.0: An environment for modern phylogenetics and evolutionary analyses in R. <em>Bioinformatics</em>, <em>35</em>(3), 526–528. <a href="https://doi.org/10.1093/bioinformatics/bty633" target="_blank" rel="noopener">https://doi.org/10.1093/bioinformatics/bty633</a></p>
+<p class="paper-ref">Parkinson, C., Kleinbaum, A. M., &amp; Wheatley, T. (2017). Spontaneous neural encoding of social network position. <em>Nature Human Behaviour</em>, <em>1</em>(5), 0072. <a href="https://doi.org/10.1038/s41562-017-0072" target="_blank" rel="noopener">https://doi.org/10.1038/s41562-017-0072</a></p>
+<p class="paper-ref">Pedersen, T. L. (2024). <em>tidygraph: A tidy API for graph manipulation</em> (Version 1.3.1) [Computer software]. <a href="https://doi.org/10.32614/CRAN.package.tidygraph" target="_blank" rel="noopener">https://doi.org/10.32614/CRAN.package.tidygraph</a></p>
+<p class="paper-ref">Pedersen, T. L. (2025). <em>ggraph: An implementation of grammar of graphics for graphs and networks</em> (Version 2.2.2) [Computer software]. <a href="https://doi.org/10.32614/CRAN.package.ggraph" target="_blank" rel="noopener">https://doi.org/10.32614/CRAN.package.ggraph</a></p>
+<p class="paper-ref">R Core Team. (2025). <em>R: A language and environment for statistical computing</em> [Computer software]. R Foundation for Statistical Computing. <a href="https://www.R-project.org/" target="_blank" rel="noopener">https://www.R-project.org/</a></p>
+<p class="paper-ref">Rammstedt, B., Danner, D., Soto, C. J., &amp; John, O. P. (2018). Validation of the short and extra-short forms of the Big Five Inventory-2 (BFI-2) and their German adaptations. <em>European Journal of Psychological Assessment</em>, <em>36</em>(1), 149–161. <a href="https://doi.org/10.1027/1015-5759/a000481" target="_blank" rel="noopener">https://doi.org/10.1027/1015-5759/a000481</a></p>
+<p class="paper-ref">Renner, B. (2006). Curiosity about people: The development of a social curiosity measure in adults. <em>Journal of Personality Assessment</em>, <em>87</em>(3), 305–316. <a href="https://doi.org/10.1207/s15327752jpa8703_11" target="_blank" rel="noopener">https://doi.org/10.1207/s15327752jpa8703_11</a></p>
+<p class="paper-ref">Revelle, W. (2026). <em>psych: Procedures for psychological, psychometric, and personality research</em> (Version 2.6.3) [Computer software]. Northwestern University. <a href="https://CRAN.R-project.org/package=psych" target="_blank" rel="noopener">https://CRAN.R-project.org/package=psych</a></p>
+<p class="paper-ref">Robins, G., Pattison, P., Kalish, Y., &amp; Lusher, D. (2007). An introduction to exponential random graph (<em>p</em>*) models for social networks. <em>Social Networks</em>, <em>29</em>(2), 173–191. <a href="https://doi.org/10.1016/j.socnet.2006.08.002" target="_blank" rel="noopener">https://doi.org/10.1016/j.socnet.2006.08.002</a></p>
+<p class="paper-ref">Rothman, K. J. (1990). No adjustments are needed for multiple comparisons. <em>Epidemiology</em>, <em>1</em>(1), 43–46. <a href="https://doi.org/10.1097/00001648-199001000-00010" target="_blank" rel="noopener">https://doi.org/10.1097/00001648-199001000-00010</a></p>
+<p class="paper-ref">Shin, W.-G., Sung, K., Bang, J., Sul, S., Youm, Y., &amp; Parkinson, C. (2026). Early neural attunement to peer status predicts future social network position and popularity in adolescents. <em>Proceedings of the National Academy of Sciences</em>, <em>123</em>(22), e2536452123. <a href="https://doi.org/10.1073/pnas.2536452123" target="_blank" rel="noopener">https://doi.org/10.1073/pnas.2536452123</a></p>
+<p class="paper-ref">Singh, M., Kaur, R., Matsuo, A., Iyengar, S. R. S., &amp; Sasahara, K. (2021). Morality-based assertion and homophily on social media: A cultural comparison between English and Japanese languages. <em>Frontiers in Psychology</em>, <em>12</em>, 768856. <a href="https://doi.org/10.3389/fpsyg.2021.768856" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyg.2021.768856</a></p>
+<p class="paper-ref">Skitka, L. J., Bauman, C. W., &amp; Sargis, E. G. (2005). Moral conviction: Another contributor to attitude strength or something more? <em>Journal of Personality and Social Psychology</em>, <em>88</em>(6), 895–917. <a href="https://doi.org/10.1037/0022-3514.88.6.895" target="_blank" rel="noopener">https://doi.org/10.1037/0022-3514.88.6.895</a></p>
+<p class="paper-ref">Smith, J. A., &amp; Moody, J. (2013). Structural effects of network sampling coverage I: Nodes missing at random. <em>Social Networks</em>, <em>35</em>(4), 652–668. <a href="https://doi.org/10.1016/j.socnet.2013.09.003" target="_blank" rel="noopener">https://doi.org/10.1016/j.socnet.2013.09.003</a></p>
+<p class="paper-ref">Snijders, T. A. B., van de Bunt, G. G., &amp; Steglich, C. E. G. (2010). Introduction to stochastic actor-based models for network dynamics. <em>Social Networks</em>, <em>32</em>(1), 44–60. <a href="https://doi.org/10.1016/j.socnet.2009.02.004" target="_blank" rel="noopener">https://doi.org/10.1016/j.socnet.2009.02.004</a></p>
+<p class="paper-ref">Sobeh, A., &amp; Shamay-Tsoory, S. (2025). The emergence of moral alignment within human groups is facilitated by interbrain synchrony. <em>Communications Biology</em>, <em>8</em>(1), 1–11. <a href="https://doi.org/10.1038/s42003-025-07831-4" target="_blank" rel="noopener">https://doi.org/10.1038/s42003-025-07831-4</a></p>
+<p class="paper-ref">Sperber, D., &amp; Baumard, N. (2012). Moral reputation: An evolutionary and cognitive perspective. <em>Mind &amp; Language</em>, <em>27</em>(5), 495–518. <a href="https://doi.org/10.1111/mila.12000" target="_blank" rel="noopener">https://doi.org/10.1111/mila.12000</a></p>
+<p class="paper-ref">Teichmann, B., Melchior, F., &amp; Kosteletos, G. (2025). German validation of three ethics questionnaires: Consequentialist Scale, Ethical Standards of Judgment Questionnaire, and revised Ethics Position Questionnaire. <em>PLOS ONE</em>, <em>20</em>(5), e0319937. <a href="https://doi.org/10.1371/journal.pone.0319937" target="_blank" rel="noopener">https://doi.org/10.1371/journal.pone.0319937</a></p>
+<p class="paper-ref">Tov, W., Nai, Z. L., &amp; Lee, H. W. (2016). Extraversion and agreeableness: Divergent routes to daily satisfaction with social relationships. <em>Journal of Personality</em>, <em>84</em>(1), 121–134. <a href="https://doi.org/10.1111/jopy.12146" target="_blank" rel="noopener">https://doi.org/10.1111/jopy.12146</a></p>
+<p class="paper-ref">Traag, V. A., Waltman, L., &amp; van Eck, N. J. (2019). From Louvain to Leiden: Guaranteeing well-connected communities. <em>Scientific Reports</em>, <em>9</em>(1), 5233. <a href="https://doi.org/10.1038/s41598-019-41695-z" target="_blank" rel="noopener">https://doi.org/10.1038/s41598-019-41695-z</a></p>
+<p class="paper-ref">Wasserman, S., &amp; Faust, K. (1994). <em>Social network analysis: Methods and applications</em>. Cambridge University Press. <a href="https://doi.org/10.1017/CBO9780511815478" target="_blank" rel="noopener">https://doi.org/10.1017/CBO9780511815478</a></p>
+<p class="paper-ref">Watts, D. J., &amp; Strogatz, S. H. (1998). Collective dynamics of ‘small-world’ networks. <em>Nature</em>, <em>393</em>(6684), 440–442. <a href="https://doi.org/10.1038/30918" target="_blank" rel="noopener">https://doi.org/10.1038/30918</a></p>
+<p class="paper-ref">Wickham, H. (2016). <em>ggplot2: Elegant graphics for data analysis</em>. Springer. <a href="https://ggplot2.tidyverse.org" target="_blank" rel="noopener">https://ggplot2.tidyverse.org</a></p>
+<p class="paper-ref">Zakharin, M., &amp; Bates, T. C. (2026). Moral foundations in the 2020s: Advancements in measurement, genetics, brain science, and real-world impact. <em>Personality and Individual Differences</em>, <em>255</em>, 113678. <a href="https://doi.org/10.1016/j.paid.2026.113678" target="_blank" rel="noopener">https://doi.org/10.1016/j.paid.2026.113678</a></p>
+</section>
+<section id="lesen-moral-flocking-supplemental-analyses">
+<h3>Supplemental Analyses</h3>
+<p>This supplement reports analyses referred to in the main manuscript that are not presented there in full: the nested ERGM specifications, the assumption checks behind the H3 and H4 regressions, the robustness checks for the community detection (E1), the bivariate QAP tests per foundation for H2, the foundation-level MRQAP models underlying the exploratory confounding analysis (E2), the party-identification control (E2), and the full distance breakdown for E4. Every value is reproduced by the deposited analysis script; no analysis appears here that is not in that script. Tables are numbered in the order in which the manuscript first refers to them. Supplemental Figures S1 to S4 follow the tables.</p>
+<h4 id="lesen-moral-flocking-nested-ergm-specifications">Nested ERGM Specifications</h4>
+<p>The Method names four nested models for H2. Their composition is given here in full. The preregistration fixes the number of models but not which foundation enters which, so the composition is ours. All four terminated on the degeneracy check of the ergm package.</p>
+<p>Model 1 (Structural Baseline): edges + mutual + gwesp(decay = 0.7, fixed = TRUE)</p>
+<p>Model 2 (+ Binding Foundations): Model 1 + absdiff(‘Proportionality’) + absdiff(‘Loyalty’) + absdiff(‘Authority’) + absdiff(‘Purity’)</p>
+<p>Model 3 (+ Individualizing Foundations): Model 2 + absdiff(‘Care’) + absdiff(‘Equality’)</p>
+<p>Model 4 (+ Controls): Model 3 + absdiff(‘Political Ideology’) + absdiff(‘Religiosity’) + nodematch(‘Gender’)</p>
+<h4 id="lesen-moral-flocking-assumption-checks-for-the-h3-and-h4-regressions">Assumption Checks for the H3 and H4 Regressions</h4>
+<p>The Method states that the same battery was applied to each regression and reported regardless of outcome. Table S1 gives those results. Bootstrapped confidence intervals were used throughout for H3 and H4, which addresses non-normality and heteroscedasticity but neither misspecification nor residual dependence. Two results therefore qualify the corresponding models and are stated in the main text: the linearity violation for H4a and the residual network autocorrelation for H4b.</p>
+<p class="paper-label" id="lesen-moral-flocking-table-s1"><strong>Table S1</strong></p>
+<p><em>Assumption Checks for the Preregistered Regressions</em></p>
+<div class="paper-table-scroll" role="region" tabindex="0" aria-label="Table S1"><table>
+
+<thead>
+<tr>
+<th scope="col">Assumption</th>
+<th class="ta-center" scope="col">H3 (total degree)</th>
+<th class="ta-center" scope="col">H4a (log betweenness)</th>
+<th class="ta-center" scope="col">H4b (clustering)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Multicollinearity (max. VIF)</td>
+<td>1.04</td>
+<td>1.08</td>
+<td>1.07</td>
+</tr>
+<tr>
+<td>Normality (Shapiro–Wilk <em>W</em>)</td>
+<td><em>W</em> = .843, <em>p</em> &lt; .001</td>
+<td><em>W</em> = .831, <em>p</em> &lt; .001</td>
+<td><em>W</em> = .898, <em>p</em> &lt; .001</td>
+</tr>
+<tr>
+<td>Homoscedasticity (NCV)</td>
+<td>χ² = 5.60, <em>p</em> = .018</td>
+<td>χ² = 99.30, <em>p</em> &lt; .001</td>
+<td>χ² = 0.32, <em>p</em> = .572</td>
+</tr>
+<tr>
+<td>Linearity (RESET)</td>
+<td><em>F</em> = 0.04, <em>p</em> = .956</td>
+<td><em>F</em> = 9.78, <em>p</em> &lt; .001</td>
+<td><em>F</em> = 0.69, <em>p</em> = .507</td>
+</tr>
+<tr>
+<td>Residual independence (Moran’s <em>I</em>)</td>
+<td>−0.10, <em>p</em> = .295</td>
+<td>0.06, <em>p</em> = .445</td>
+<td>0.43, <em>p</em> &lt; .001</td>
+</tr>
+<tr>
+<td>Influence (Cook’s <em>D</em> / outliers)</td>
+<td>9 / 2</td>
+<td>8 / 2</td>
+<td>2 / 0</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Note.</em> <em>N</em> = 112 for H3 and H4a, <em>n</em> = 78 for H4b. VIF = variance inflation factor; the value reported is the largest generalized VIF in the model. The non-constant variance test is <em>car::ncvTest</em>; the linearity test is the Ramsey RESET on the squared and cubed fitted values; Moran’s <em>I</em> is computed on the model residuals with the symmetrized participant adjacency matrix as the weight matrix. Cases flagged by Cook’s distance use the 4/(<em>n</em> − <em>k</em> − 1) rule; the leave-one-out models reported in the main text exclude the cases identified by the Bonferroni outlier test, not all Cook-flagged cases.</p>
+<h4 id="lesen-moral-flocking-robustness-of-the-community-detection-e1">Robustness of the Community Detection (E1)</h4>
+<p>Two checks accompanied the Louvain community detection. Because a modularity-maximizing algorithm returns a partition on any graph, the observed modularity was compared against a null distribution from 5,000 degree-preserving rewirings of the observed network, re-running Louvain on each. Because Louvain is stochastic and may settle in different local optima, the detection was repeated with the Leiden algorithm (Traag et al., 2019) under the modularity objective, and the agreement between the two partitions quantified. A Leiden solution under the constant Potts model was inspected as a further sensitivity check; at a resolution of 1 it dissolves the network into 112 singletons and yields no comparable modularity, which is why it serves as a sensitivity check only.</p>
+<p class="paper-label" id="lesen-moral-flocking-table-s2"><strong>Table S2</strong></p>
+<p><em>Community Detection Under Three Algorithms</em></p>
+<div class="paper-table-scroll" role="region" tabindex="0" aria-label="Table S2"><table>
+
+<thead>
+<tr>
+<th scope="col">Solution</th>
+<th class="ta-center" scope="col">Communities</th>
+<th class="ta-center" scope="col">Singletons</th>
+<th class="ta-center" scope="col"><em>Q</em></th>
+<th class="ta-center" scope="col">ARI</th>
+<th class="ta-center" scope="col">NMI</th>
+<th class="ta-center" scope="col">PERMANOVA</th>
+<th class="ta-center" scope="col">Betadisper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Louvain (reported)</td>
+<td class="ta-center">24</td>
+<td class="ta-center">9</td>
+<td class="ta-center">.775</td>
+<td class="ta-center">—</td>
+<td class="ta-center">—</td>
+<td><em>F</em> = 1.50, <em>p</em> = .007</td>
+<td><em>F</em> = 2.55, <em>p</em> = .002</td>
+</tr>
+<tr>
+<td>Leiden (modularity)</td>
+<td class="ta-center">23</td>
+<td class="ta-center">9</td>
+<td class="ta-center">.776</td>
+<td class="ta-center">.828</td>
+<td class="ta-center">.940</td>
+<td><em>F</em> = 1.54, <em>p</em> = .005</td>
+<td><em>F</em> = 2.78, <em>p</em> = .001</td>
+</tr>
+<tr>
+<td>Leiden (CPM, res = 1)</td>
+<td class="ta-center">112</td>
+<td class="ta-center">112</td>
+<td class="ta-center">—</td>
+<td class="ta-center">.000</td>
+<td class="ta-center">.750</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Note.</em> <em>N</em> = 112. <em>Q is Newman modularity; the adjusted Rand index (ARI) and normalized mutual information (NMI) give agreement with the reported Louvain partition. Both modularity values exceed a degree-preserving null (null M</em> = .611, <em>SD</em> = .014, <em>p</em> &lt; .001, 5,000 rewirings). PERMANOVA tests whether communities differ in their mean six-foundation MFQ-2 profile (Euclidean distance, 9,999 permutations), <em>df</em> = 23, 88 for Louvain and 22, 89 for Leiden; betadisper tests homogeneity of multivariate dispersion. Dispersion differs under both solutions, so the PERMANOVA result cannot be attributed to differences in location alone. With 24 unequal groups and nine singletons the model degrees of freedom are large relative to <em>N</em>, and <em>R²</em> is inflated accordingly.</p>
+<h4 id="lesen-moral-flocking-bivariate-qap-tests-per-foundation-for-h2">Bivariate QAP Tests per Foundation for H2</h4>
+<p>Six bivariate QAP correlations, one per foundation, provide a check on H2 that does not depend on the exponential random graph specification. Neither they nor the reduced model that carries H2 was preregistered. They are reported for completeness.</p>
+<p class="paper-label" id="lesen-moral-flocking-table-s3"><strong>Table S3</strong></p>
+<p><em>Bivariate QAP Correlations per Moral Foundation</em></p>
+<div class="paper-table-scroll" role="region" tabindex="0" aria-label="Table S3"><table>
+
+<thead>
+<tr>
+<th scope="col">Moral foundation</th>
+<th class="ta-center" scope="col">Type</th>
+<th class="ta-center" scope="col"><em>r</em> (QAP)</th>
+<th class="ta-center" scope="col"><em>p</em></th>
+<th class="ta-center" scope="col"><em>p</em> (Holm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Care</td>
+<td>Individualizing</td>
+<td class="ta-right">−.009</td>
+<td class="ta-right">.502</td>
+<td class="ta-right">1.000</td>
+</tr>
+<tr>
+<td>Equality</td>
+<td>Individualizing</td>
+<td class="ta-right">.005</td>
+<td class="ta-right">.675</td>
+<td class="ta-right">1.000</td>
+</tr>
+<tr>
+<td>Proportionality</td>
+<td>Binding</td>
+<td class="ta-right">.003</td>
+<td class="ta-right">.833</td>
+<td class="ta-right">1.000</td>
+</tr>
+<tr>
+<td>Loyalty</td>
+<td>Binding</td>
+<td class="ta-right">.013</td>
+<td class="ta-right">.338</td>
+<td class="ta-right">1.000</td>
+</tr>
+<tr>
+<td>Authority</td>
+<td>Binding</td>
+<td class="ta-right">.032</td>
+<td class="ta-right">.020</td>
+<td class="ta-right">.119</td>
+</tr>
+<tr>
+<td>Purity</td>
+<td>Binding</td>
+<td class="ta-right">.017</td>
+<td class="ta-right">.210</td>
+<td class="ta-right">1.000</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Note.</em> <em>N</em> = 112. Each correlation is between the social adjacency matrix and the absolute-difference matrix for one foundation, tested against 5,000 QAP permutations; <em>p</em>-values are two-tailed. Holm–Bonferroni correction is applied across the six tests. Authority is the only foundation associated with tie formation before correction, and it does not survive the correction.</p>
+<h4 id="lesen-moral-flocking-foundation-level-mrqap-models-basis-of-e2">Foundation-Level MRQAP Models (Basis of E2)</h4>
+<p>The exploratory confounding analysis (E2) compares a foundation-level logistic MRQAP without ideological controls (M1) against the same model with political ideology difference, religiosity difference and gender matching added (M2). The main text reports only the percentage change in each coefficient; Table S4 gives both models.</p>
+<p class="paper-label" id="lesen-moral-flocking-table-s4"><strong>Table S4</strong></p>
+<p><em>Foundation-Level Logistic MRQAP Without and With Ideological Controls</em></p>
+<div class="paper-table-scroll" role="region" tabindex="0" aria-label="Table S4"><table>
+
+<thead>
+<tr>
+<th scope="col">Moral foundation</th>
+<th class="ta-center" scope="col">Type</th>
+<th class="ta-center" scope="col">M1 <em>b</em></th>
+<th class="ta-center" scope="col">M1 <em>p</em></th>
+<th class="ta-center" scope="col">M2 <em>b</em></th>
+<th class="ta-center" scope="col">M2 <em>p</em></th>
+<th class="ta-center" scope="col">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Care</td>
+<td>Individualizing</td>
+<td class="ta-right">0.066</td>
+<td class="ta-right">.525</td>
+<td class="ta-right">0.064</td>
+<td class="ta-right">.538</td>
+<td class="ta-right">−2.4%</td>
+</tr>
+<tr>
+<td>Equality</td>
+<td>Individualizing</td>
+<td class="ta-right">−0.009</td>
+<td class="ta-right">.939</td>
+<td class="ta-right">−0.021</td>
+<td class="ta-right">.860</td>
+<td class="ta-right">+144.7%</td>
+</tr>
+<tr>
+<td>Proportionality</td>
+<td>Binding</td>
+<td class="ta-right">0.038</td>
+<td class="ta-right">.726</td>
+<td class="ta-right">0.028</td>
+<td class="ta-right">.793</td>
+<td class="ta-right">−25.4%</td>
+</tr>
+<tr>
+<td>Loyalty</td>
+<td>Binding</td>
+<td class="ta-right">−0.017</td>
+<td class="ta-right">.875</td>
+<td class="ta-right">−0.016</td>
+<td class="ta-right">.888</td>
+<td class="ta-right">−6.6%</td>
+</tr>
+<tr>
+<td>Authority</td>
+<td>Binding</td>
+<td class="ta-right">−0.256</td>
+<td class="ta-right">.045</td>
+<td class="ta-right">−0.264</td>
+<td class="ta-right">.043</td>
+<td class="ta-right">+3.3%</td>
+</tr>
+<tr>
+<td>Purity</td>
+<td>Binding</td>
+<td class="ta-right">−0.091</td>
+<td class="ta-right">.424</td>
+<td class="ta-right">−0.057</td>
+<td class="ta-right">.633</td>
+<td class="ta-right">−37.5%</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Note.</em> <em>N</em> = 112 participants, 216 directed ties. Coefficients are log-odds from <em>sna::netlogit</em> with 5,000 QAP permutations; <em>p</em>-values are two-tailed permutation values (pgreqabs). M2 additionally contains political ideology difference, religiosity difference and gender matching. Change is the percentage change in the absolute coefficient from M1 to M2; a positive value means the coefficient grew once ideology was controlled. Holm–Bonferroni corrected <em>p</em>-values for M1 are 1.000 for every foundation except Authority (.269). The percentages are uninterpretable where the M1 coefficient is near zero, as for Equality. This analysis is descriptive and carries no significance test. Multicollinearity among the M2 predictors is negligible, because the largest variance inflation factor across the six foundations and the three controls is 1.35 (Authority).</p>
+<h4 id="lesen-moral-flocking-party-identification-as-a-categorical-ideology-control-e2">Party Identification as a Categorical Ideology Control (E2)</h4>
+<p>The confounding analysis above controls ideology with continuous measures. Party identification operationalizes the same construct categorically and offers an independent check. Participants who named no party are excluded, leaving 104 of 112, so this model is estimated on a slightly smaller node set than M1 and the coefficients are not directly comparable in magnitude. This analysis was not preregistered.</p>
+<p class="paper-label" id="lesen-moral-flocking-table-s5"><strong>Table S5</strong></p>
+<p><em>Party Matching and Foundation-Specific Homophily</em></p>
+<div class="paper-table-scroll" role="region" tabindex="0" aria-label="Table S5"><table>
+
+<thead>
+<tr>
+<th scope="col">Term</th>
+<th class="ta-center" scope="col"><em>b</em></th>
+<th class="ta-center" scope="col"><em>p</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Party matching, bivariate QAP</td>
+<td class="ta-center">.008</td>
+<td class="ta-center">.578</td>
+</tr>
+<tr>
+<td>MRQAP Care</td>
+<td class="ta-center">0.084</td>
+<td class="ta-center">.447</td>
+</tr>
+<tr>
+<td>MRQAP Equality</td>
+<td class="ta-center">−0.037</td>
+<td class="ta-center">.753</td>
+</tr>
+<tr>
+<td>MRQAP Proportionality</td>
+<td class="ta-center">0.026</td>
+<td class="ta-center">.815</td>
+</tr>
+<tr>
+<td>MRQAP Loyalty</td>
+<td class="ta-center">−0.033</td>
+<td class="ta-center">.806</td>
+</tr>
+<tr>
+<td>MRQAP Authority</td>
+<td class="ta-center">−0.270</td>
+<td class="ta-center">.048</td>
+</tr>
+<tr>
+<td>MRQAP Purity</td>
+<td class="ta-center">0.005</td>
+<td class="ta-center">.965</td>
+</tr>
+<tr>
+<td>MRQAP party matching</td>
+<td class="ta-center">0.034</td>
+<td class="ta-center">.873</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Note.</em> <em>n</em> = 104 participants who named a party, of 112. The first row is a bivariate QAP correlation between the social adjacency matrix and the party-match matrix; the remaining rows are log-odds from a logistic MRQAP containing the six absolute-difference terms and party matching, with 5,000 QAP permutations and two-tailed <em>p</em>-values. Party matching does not predict tie formation, and the Authority coefficient stays close to its value in M1 (<em>b</em> = −0.256) despite the reduced node set, so the foundation-level effect is not carried by shared party identification.</p>
+<h4 id="lesen-moral-flocking-moral-foundation-similarity-by-geodesic-distance-e4">Moral Foundation Similarity by Geodesic Distance (E4)</h4>
+<p>The main text reports the three connected distance categories. Table S6 adds the unreachable dyads, which fall in no distance category because no path connects them.</p>
+<p class="paper-label" id="lesen-moral-flocking-table-s6"><strong>Table S6</strong></p>
+<p><em>Moral Distance by Geodesic Distance Category</em></p>
+<div class="paper-table-scroll" role="region" tabindex="0" aria-label="Table S6"><table>
+
+<thead>
+<tr>
+<th scope="col">Geodesic distance</th>
+<th class="ta-center" scope="col"><em>n</em> dyads</th>
+<th class="ta-center" scope="col"><em>M</em></th>
+<th class="ta-center" scope="col"><em>SD</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direct tie</td>
+<td class="ta-center">142</td>
+<td class="ta-center">0.92</td>
+<td class="ta-center">0.51</td>
+</tr>
+<tr>
+<td>Two steps</td>
+<td class="ta-center">351</td>
+<td class="ta-center">1.03</td>
+<td class="ta-center">0.50</td>
+</tr>
+<tr>
+<td>Three or more steps</td>
+<td class="ta-center">4,970</td>
+<td class="ta-center">1.01</td>
+<td class="ta-center">0.49</td>
+</tr>
+<tr>
+<td>Unreachable</td>
+<td class="ta-center">753</td>
+<td class="ta-center">1.02</td>
+<td class="ta-center">0.56</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Note.</em> Moral distance is 1 − <em>r</em> between the two participants’ z-standardized six-dimensional MFQ-2 profiles, so lower values mean greater similarity. Unreachable dyads lie in different components of the network and are excluded from the trend tests, which are defined over ordered distance categories. Kruskal–Wallis across the three connected categories: <em>H</em> = 5.40, <em>p</em> = .145.</p>
+<p>The preregistration does not specify a transformation of the pairwise correlation. The main analysis models moral distance (1 − <em>r</em>), which keeps the outcome on the same scale as the distance measure used throughout and avoids the instability of the inverse hyperbolic tangent at correlations near ±1. The Fisher-z specification gives the same conclusion, because in the linear mixed model with crossed random effects geodesic distance did not predict Fisher-<em>z</em> transformed similarity (<em>b</em> = 0.014, <em>SE</em> = 0.017, <em>t</em> = 0.82, <em>p</em> = .411).</p>
+<h4 id="lesen-moral-flocking-dispersion-of-the-moral-foundation-similarity-index">Dispersion of the Moral Foundation Similarity Index</h4>
+<p>The index is a Pearson correlation over the six moral foundation scores, so its sampling distribution is wide. Across the 6,216 dyads it has M = −.01 and SD = 0.50, and 40% of dyads exceed |r| = .50. The deposited script writes these values to moral_similarity_index_dispersion.csv.</p>
+<h4 id="lesen-moral-flocking-supplemental-figures">Supplemental Figures</h4>
+<p><em>Figure S1.</em> Participant Flow From the Full First-Semester Roster to the Analytic Sample.</p>
+<p class="paper-figure"><img src="lesen-moral-flocking-fig3.webp" alt="Figure S1. Participant Flow From the Full First-Semester Roster to the Analytic Sample." width="1600" height="1300" loading="lazy"></p>
+<p><em>Figure S2.</em> Intercorrelations Among All Measures. Lower triangle, ordered by Ward.D2 clustering.</p>
+<p class="paper-figure"><img src="lesen-moral-flocking-fig4.webp" alt="Figure S2. Intercorrelations Among All Measures. Lower triangle, ordered by Ward.D2 clustering." width="1600" height="1600" loading="lazy"></p>
+<p><em>Figure S3.</em> Mean MFQ-2 Profile of Each Detected Community. Profiles are z-standardized per foundation.</p>
+<p class="paper-figure"><img src="lesen-moral-flocking-fig5.webp" alt="Figure S3. Mean MFQ-2 Profile of Each Detected Community. Profiles are z-standardized per foundation." width="1600" height="1400" loading="lazy"></p>
+<p><em>Figure S4.</em> Mean Moral Distance per Geodesic Distance Category. Error bars are 95% confidence intervals.</p>
+<p class="paper-figure"><img src="lesen-moral-flocking-fig6.webp" alt="Figure S4. Mean Moral Distance per Geodesic Distance Category. Error bars are 95% confidence intervals." width="1600" height="800" loading="lazy"></p>
+</section>
+</article>
+        </main>
+
+        <footer id="footer">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="imprint.html" hreflang="de">Impressum</a>
+                    <span class="separator">|</span>
+                    <a href="privacy.html" hreflang="de">Datenschutz</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>

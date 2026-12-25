@@ -1224,6 +1224,13 @@ em {
    RESPONSIVE
    ============================================ */
 
+/* Startseiten: Kontakt-Link links neben Sprach- und Theme-Knopf halten */
+@media (min-width: 751px) and (max-width: 1450px) {
+    .float-controls:has(.lang-float-btn) ~ #canvas .header-right {
+        margin-right: 26px;
+    }
+}
+
 /* Tablet & Mobile: Stack header & columns, keep compact inline nav visible */
 @media (max-width: 750px) {
     #canvas {
@@ -1299,6 +1306,16 @@ em {
 
 /* Small phones */
 @media (max-width: 480px) {
+    /* Seitenrand kommt schon von #canvas; lange Überschriften brauchen die Breite */
+    .legal-content {
+        padding-right: 0;
+        padding-left: 0;
+    }
+
+    .legal-content h1 {
+        font-size: min(1.6em, 6.2vw);
+    }
+
     #header {
         padding-top: 42px;
     }

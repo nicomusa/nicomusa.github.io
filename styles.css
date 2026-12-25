@@ -1290,8 +1290,19 @@ em {
     }
 }
 
+/* Name beginnt unterhalb der schwebenden Knöpfe, sonst verdecken sie ihn */
+@media (max-width: 600px) {
+    #header {
+        padding-top: 52px;
+    }
+}
+
 /* Small phones */
 @media (max-width: 480px) {
+    #header {
+        padding-top: 42px;
+    }
+
     #canvas {
         padding: 10px 20px 0;
     }

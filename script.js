@@ -71,7 +71,7 @@
                     return res.text();
                 }).then(function(source) {
                     var paper = new DOMParser().parseFromString(source, 'text/html').querySelector('.paper');
-                    if (!paper) throw new Error('Kein Lesetext');
+                    if (!paper) throw new Error('Missing reading text');
                     return document.importNode(paper, true);
                 });
                 cache[url].catch(function() { delete cache[url]; });

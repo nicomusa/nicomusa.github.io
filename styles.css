@@ -1,7 +1,5 @@
 /* ========================================
    Nico Sebastian Musa — Stylesheet
-   Design inspiriert von home.benecke.com
-   (Squarespace 7 — Template: Avenue)
    ======================================== */
 
 /* ----- Self-hosted Webfonts (statische Schnitte, Latin) ----- */
@@ -499,15 +497,15 @@ em {
 }
 
 /* ============================================
-   COLS — Squarespace-inspired 2-column grid
+   COLS — 2-column grid
    ============================================ */
-.sqs-row {
+.layout-row {
     display: flex;
     gap: 40px;
     margin: 0;
 }
 
-.sqs-col {
+.layout-col {
     flex: 1;
     min-width: 0;
 }
@@ -580,7 +578,7 @@ em {
 }
 
 /* ============================================
-   TAG CLOUD (Benecke-style)
+   TAG CLOUD
    ============================================ */
 .tags-cloud {
     display: flex;
@@ -1085,7 +1083,7 @@ em {
 }
 
 /* ============================================
-   FOOTER (Benecke-inspired)
+   FOOTER
    ============================================ */
 #footer {
     margin-top: 30px;
@@ -1255,12 +1253,12 @@ em {
         text-align: center;
     }
 
-    .sqs-row {
+    .layout-row {
         flex-direction: column;
         gap: 20px;
     }
 
-    .sqs-col-6 {
+    .layout-col-6 {
         width: 100%;
     }
 

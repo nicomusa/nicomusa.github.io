@@ -4,34 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Sicherheit: Content-Security-Policy (rein lokal, keine Drittanbieter) + Referrer -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
 
-    <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="icon" sizes="32x32" href="favicon.ico">
 
-    <!-- Theme + Interaktion (extern, kein Inline-JS) -->
-    <script src="script.js?v=13"></script>
+    <script src="script.js?v=14"></script>
     <title>Datenschutz – Nico Sebastian Musa</title>
     <link rel="canonical" href="https://nicomusa.github.io/privacy.html">
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)">
-    <!-- Schriften vorab laden, damit der Text gleich in der richtigen Schrift erscheint -->
     <link rel="preload" href="jost-300.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="jost-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="jost-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="source-sans-3-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="source-sans-3-400i.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css?v=13">
+    <link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body>
 
     <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
 
-    <!-- Floating Controls: Theme (top right) -->
     <div class="float-controls">
         <button id="themeToggle" class="theme-float-btn" type="button" aria-label="Farbschema wechseln" aria-pressed="false" title="Farbschema wechseln">
             <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
@@ -46,7 +41,6 @@
 
     <div id="canvas">
 
-        <!-- Header / Navigation -->
         <header id="header">
             <div id="logo">
                 <div class="logo"><a href="index.html">Nico Sebastian Musa, M.Sc.</a></div>
@@ -64,7 +58,6 @@
 
         <div class="page-divider"></div>
 
-        <!-- Legal Content -->
         <main id="main-content" class="legal-content" tabindex="-1">
             <h1>Datenschutzerklärung</h1>
 
@@ -123,7 +116,6 @@
             </p>
         </main>
 
-        <!-- Footer -->
         <footer id="footer">
             <div class="footer-content">
                 <p class="copyright">© 2026 Nico Sebastian Musa – alle Rechte vorbehalten</p>

@@ -1,11 +1,5 @@
-/* ========================================
-   Nico Sebastian Musa — Theme Switcher
-   Externes Script (kein Inline-JS) —
-   erlaubt strenge Content-Security-Policy.
-   ======================================== */
 (function() {
     'use strict';
-
     var THEME_KEY = 'theme-preference';
     var html = document.documentElement;
     var colorSchemeQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
@@ -22,9 +16,7 @@
     function saveStoredTheme(mode) {
         try {
             localStorage.setItem(THEME_KEY, mode);
-        } catch (err) {
-            // Speicher blockiert (z. B. strikter Privatmodus) — Theme gilt nur für diese Sitzung.
-        }
+        } catch (err) {}
     }
 
     function resolveInitialTheme() {
@@ -33,29 +25,22 @@
         return (colorSchemeQuery && colorSchemeQuery.matches) ? 'dark' : 'light';
     }
 
-    // ---- Theme so früh wie möglich setzen (kein Flash) ----
     html.setAttribute('data-theme', resolveInitialTheme());
 
-    // ---- Lesefenster für Publikationen ----
-    // Zeigen auf das Icon = Vorschau; Klick, Tippen oder Enter = angeheftet (modal).
-    // Ohne JavaScript führt das Icon als normaler Link zur Leseseite.
     function initPaperReader(isEn) {
         var links = document.querySelectorAll('.paper-open');
         if (!links.length || !window.fetch || !window.HTMLDialogElement) return;
-
         var OPEN_DELAY = 250;
         var CLOSE_DELAY = 350;
         var text = isEn
             ? { contents: 'Contents', back: '← Back', page: 'Open as page', close: 'Close', loading: 'Loading …', error: 'The text could not be loaded.', original: 'Open the original', label: 'Publication' }
             : { contents: 'Inhalt', back: '← Zurück', page: 'Als Seite öffnen', close: 'Schließen', loading: 'Wird geladen …', error: 'Der Text konnte nicht geladen werden.', original: 'Original öffnen', label: 'Publikation' };
-
         var cache = {};
-        var active = null;      // Icon des offenen Fensters
+        var active = null;
         var pinned = false;
-        var history = [];       // Lesepositionen vor Sprüngen
+        var history = [];
         var openTimer = 0;
         var closeTimer = 0;
-
         var dialog = document.createElement('dialog');
         dialog.className = 'paper-dialog';
         dialog.innerHTML =
@@ -67,7 +52,6 @@
             '<button type="button" class="paper-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"/></svg></button>' +
             '</div><div class="paper-scroll" tabindex="0"></div>';
         document.body.appendChild(dialog);
-
         var scroller = dialog.querySelector('.paper-scroll');
         var tocBtn = dialog.querySelector('.paper-toc-btn');
         var backBtn = dialog.querySelector('.paper-back');
@@ -80,7 +64,6 @@
         closeBtn.setAttribute('title', text.close);
         scroller.setAttribute('aria-label', text.label);
         scroller.setAttribute('role', 'region');
-
         function loadPaper(url) {
             if (!cache[url]) {
                 cache[url] = fetch(url).then(function(res) {
@@ -95,7 +78,6 @@
             }
             return cache[url];
         }
-
         function showStatus(message, href) {
             var p = document.createElement('p');
             p.className = 'paper-status';
@@ -112,14 +94,11 @@
             }
             scroller.replaceChildren(p);
         }
-
-        // Rechts neben dem Icon, fast bildschirmhoch: So liegt das Fenster direkt am Mausweg.
         function place(link) {
             var rect = link.getBoundingClientRect();
             var height = Math.min(window.innerHeight - 32, 860);
             var top = Math.max(16, Math.min(rect.top - 60, window.innerHeight - height - 16));
             dialog.style.setProperty('--paper-top', top + 'px');
-            // Rechts zu wenig Platz (Icon mitten im Text): Fenster am rechten Rand über das Icon legen
             var left = rect.right + 4;
             if (window.innerWidth - left - 24 < 560) {
                 left = Math.max(16, window.innerWidth - 24 - 820);
@@ -127,12 +106,10 @@
             dialog.style.setProperty('--paper-left', Math.round(left) + 'px');
             dialog.style.setProperty('--paper-height', height + 'px');
         }
-
         function clearTimers() {
             clearTimeout(openTimer);
             clearTimeout(closeTimer);
         }
-
         function pin() {
             if (pinned) return;
             var top = scroller.scrollTop;
@@ -143,7 +120,6 @@
             scroller.scrollTop = top;
             scroller.focus({ preventScroll: true });
         }
-
         function open(link, asPinned) {
             clearTimers();
             if (active !== link) {
@@ -172,11 +148,9 @@
             if (asPinned) {
                 pin();
             } else if (!dialog.open) {
-                // show() würde den Fokus in die Vorschau ziehen; das Attribut öffnet ohne Fokuswechsel.
                 dialog.setAttribute('open', '');
             }
         }
-
         function close(returnFocus) {
             clearTimers();
             if (!active) return;
@@ -193,12 +167,10 @@
             }
             if (returnFocus && wasPinned) link.focus({ preventScroll: true });
         }
-
         function scheduleClose() {
             clearTimers();
             if (!pinned) closeTimer = setTimeout(function() { close(false); }, CLOSE_DELAY);
         }
-
         function jumpTo(target) {
             history.push(scroller.scrollTop);
             backBtn.hidden = false;
@@ -210,7 +182,6 @@
             target.setAttribute('tabindex', '-1');
             target.focus({ preventScroll: true });
         }
-
         links.forEach(function(link) {
             link.addEventListener('pointerenter', function(e) {
                 if (e.pointerType !== 'mouse' || pinned) return;
@@ -233,15 +204,13 @@
                 }
             });
         });
-
         dialog.addEventListener('pointerenter', clearTimers);
         dialog.addEventListener('pointerleave', function(e) {
             if (e.pointerType === 'mouse') scheduleClose();
         });
-
         dialog.addEventListener('click', function(e) {
             if (e.target === dialog) {
-                close(true); // Klick auf den Hintergrund
+                close(true);
                 return;
             }
             var anchor = e.target.closest('a[href^="#"]');
@@ -263,12 +232,10 @@
                 scroller.focus({ preventScroll: true });
             }
         });
-
         dialog.addEventListener('cancel', function(e) {
             e.preventDefault();
             close(true);
         });
-        // Falls der Browser das Fenster selbst schließt (z. B. wiederholtes Esc)
         dialog.addEventListener('close', function() {
             if (pinned && !dialog.open) close(true);
         });
@@ -284,13 +251,11 @@
     }
 
     function init() {
-        // ---- Theme Toggle ----
         var btn = document.getElementById('themeToggle');
         var isEn = html.getAttribute('lang') === 'en';
         var labelMap = isEn
             ? { 'light': 'Light', 'dark': 'Dark' }
             : { 'light': 'Hell', 'dark': 'Dunkel' };
-
         function applyTheme(mode, persist) {
             var normalized = (mode === 'dark') ? 'dark' : 'light';
             html.setAttribute('data-theme', normalized);
@@ -310,32 +275,25 @@
                 btn.setAttribute('aria-pressed', normalized === 'dark' ? 'true' : 'false');
             }
         }
-
         applyTheme(resolveInitialTheme(), false);
-
         if (btn) {
             btn.addEventListener('click', function() {
                 var current = html.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
                 applyTheme(current === 'dark' ? 'light' : 'dark', true);
             });
         }
-
-        // ---- Herz im Footer: kurze Animation bei Klick (auch mehrfach hintereinander) ----
         var heart = document.querySelector('.footer-heart');
         if (heart) {
             heart.addEventListener('click', function() {
                 heart.classList.remove('is-beating');
-                void heart.offsetWidth; // Reflow, damit die Animation neu startet
+                void heart.offsetWidth;
                 heart.classList.add('is-beating');
             });
             heart.addEventListener('animationend', function() {
                 heart.classList.remove('is-beating');
             });
         }
-
         initPaperReader(isEn);
-
-        // OS-Farbschema live übernehmen, solange keine manuelle Wahl gespeichert ist
         if (colorSchemeQuery) {
             var handleSchemeChange = function(e) {
                 if (!readStoredTheme()) {
@@ -349,7 +307,6 @@
             }
         }
     }
-
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', init);
     } else {

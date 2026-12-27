@@ -4,11 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Security: Content-Security-Policy (self-hosted only, no third-party requests) + Referrer -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
 
-    <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="icon" sizes="32x32" href="favicon.ico">
 
@@ -21,7 +19,6 @@
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)">
 
-    <!-- Open Graph / link previews -->
     <meta property="og:type" content="profile">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Nico Sebastian Musa">
@@ -32,7 +29,6 @@
     <meta property="og:image:alt" content="Portrait of Nico Sebastian Musa">
     <meta name="twitter:card" content="summary">
 
-    <!-- Structured data (Person) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -68,22 +64,19 @@
     }
     </script>
 
-    <!-- Theme (external script, no inline JS) -->
-    <script src="script.js?v=13"></script>
-    <!-- Preload fonts so the text appears in its final typeface right away -->
+    <script src="script.js?v=14"></script>
     <link rel="preload" href="jost-300.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="jost-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="jost-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="source-sans-3-400.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="source-sans-3-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="source-sans-3-400i.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css?v=13">
+    <link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body id="top">
 
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- Floating Controls: Language & Theme (top right) -->
     <div class="float-controls">
         <a class="lang-float-btn" href="index.html" hreflang="de" lang="de" aria-label="Sprache auf Deutsch wechseln" title="Deutsch">DE</a>
         <button id="themeToggle" class="theme-float-btn" type="button" aria-label="Toggle color scheme" aria-pressed="false" title="Toggle color scheme">
@@ -97,12 +90,8 @@
         </button>
     </div>
 
-    <!-- ============================================
-         CANVAS (main wrapper)
-         ============================================ -->
     <div id="canvas">
 
-        <!-- ========== HEADER / NAVIGATION ========== -->
         <header id="header">
             <div id="logo">
                 <h1 class="logo"><a href="#top">Nico Sebastian Musa, M.Sc.</a></h1>
@@ -120,10 +109,8 @@
 
         <div class="page-divider"></div>
 
-        <!-- ========== MAIN CONTENT ========== -->
         <main id="main-content" class="extra-wrapper page-header" tabindex="-1">
 
-            <!-- ---- EDUCATION ---- -->
             <section id="education" class="section-block">
                 <img class="profile-img" src="profilbild.jpg" alt="Portrait of Nico Sebastian Musa" width="600" height="600">
                 <p class="intro-bio">I am a psychologist (M.Sc.) specializing in clinical psychology and psychotherapy. Since October 2026, I have been studying medicine in the Augsburg Competency-Based Medical Program at the University of Augsburg. I also develop educational software for psychology students at PsyLearn. Previously, I conducted quantitative research in clinical and moral psychology.</p>
@@ -210,7 +197,6 @@
 
             <hr class="section-divider">
 
-            <!-- ---- PRACTICAL EXPERIENCE ---- -->
             <section id="experience" class="section-block">
                 <h2 class="section-heading">Practical Experience</h2>
                 <ul class="academic-list">
@@ -258,7 +244,6 @@
 
             <hr class="section-divider">
 
-            <!-- ---- PUBLICATIONS ---- -->
             <section id="publications" class="section-block">
                 <h2 class="section-heading">Publications</h2>
                 <ul class="publication-list">
@@ -292,7 +277,6 @@
 
             <hr class="section-divider">
 
-            <!-- ---- SCHOLARSHIPS ---- -->
             <section id="scholarships" class="section-block">
                 <h2 class="section-heading">Scholarships</h2>
                 <ul class="academic-list">
@@ -303,7 +287,6 @@
 
             <hr class="section-divider">
 
-            <!-- ---- CONTACT ---- -->
             <section id="contact" class="section-block">
                 <h2 class="section-heading">Contact</h2>
                 <p class="contact-detail">Inquiries regarding relevant collaborations of any kind, as well as published data and materials, are welcome at any time.<br>I explicitly do not offer psychotherapeutic treatment.</p>
@@ -322,9 +305,8 @@
                 </div>
             </section>
 
-        </main><!-- /page-header -->
+        </main>
 
-        <!-- ========== FOOTER ========== -->
         <footer id="footer">
             <div class="footer-content">
                 <p class="copyright">© 2026 Nico Sebastian Musa – all rights reserved</p>
@@ -337,7 +319,7 @@
             </div>
         </footer>
 
-    </div><!-- /canvas -->
+    </div>
 
 </body>
 </html>

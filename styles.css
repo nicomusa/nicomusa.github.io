@@ -1,8 +1,3 @@
-/* ========================================
-   Nico Sebastian Musa — Stylesheet
-   ======================================== */
-
-/* ----- Self-hosted Webfonts (statische Schnitte, Latin) ----- */
 @font-face {
     font-family: 'Jost';
     font-style: normal;
@@ -51,7 +46,6 @@
     src: url('source-sans-3-400i.woff2') format('woff2');
 }
 
-/* Ersatzschriften: Arial auf die Maße der Webfonts gebracht, damit beim Laden nichts verrutscht */
 @font-face {
     font-family: 'Jost Fallback';
     font-style: normal;
@@ -124,7 +118,6 @@
     unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0300-0301, U+0303-0304, U+0308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
 }
 
-/* ----- CSS Custom Properties (Light Theme — default) ----- */
 :root {
     color-scheme: light;
     --bg: #ffffff;
@@ -153,7 +146,6 @@
     --transition-speed: 0.2s;
 }
 
-/* ----- Dark Theme ----- */
 [data-theme="dark"] {
     color-scheme: dark;
     --bg: #1a1a1a;
@@ -181,7 +173,6 @@
     --shadow-strong: rgba(255, 255, 255, 0.12);
 }
 
-/* ----- Reset & Base ----- */
 *, *::before, *::after {
     box-sizing: border-box;
     margin: 0;
@@ -203,7 +194,6 @@ body {
                 color var(--transition-speed) ease;
 }
 
-/* ----- Skip Link (Barrierefreiheit) ----- */
 .skip-link {
     position: fixed;
     top: -100px;
@@ -230,7 +220,6 @@ main:focus {
     outline: none;
 }
 
-/* ----- Links & Focus ----- */
 a {
     color: var(--link);
     text-decoration: none;
@@ -254,7 +243,6 @@ button:focus:not(:focus-visible) {
     outline: none;
 }
 
-/* ----- Typography ----- */
 strong {
     font-weight: 600;
     color: var(--text);
@@ -269,18 +257,12 @@ em {
     font-size: 0.95em;
 }
 
-/* ============================================
-   CANVAS — Main Wrapper
-   ============================================ */
 #canvas {
     max-width: 1400px;
     margin: 0 auto;
     padding: 10px 75px 0;
 }
 
-/* ============================================
-   HEADER / LOGO
-   ============================================ */
 #header {
     position: relative;
     z-index: 900;
@@ -320,9 +302,6 @@ em {
     align-items: center;
 }
 
-/* ============================================
-   FLOATING CONTROLS — Language & Theme (top right)
-   ============================================ */
 .float-controls {
     position: fixed;
     top: 16px;
@@ -386,7 +365,6 @@ em {
     height: 20px;
 }
 
-/* Icon-Wechsel rein über CSS — kein Icon-Flash vor init() */
 .theme-float-btn .icon-moon {
     display: none;
 }
@@ -399,9 +377,6 @@ em {
     display: block;
 }
 
-/* ============================================
-   TOP NAVIGATION
-   ============================================ */
 #topNav {
     position: relative;
     z-index: 890;
@@ -438,7 +413,6 @@ em {
     text-decoration: none;
 }
 
-/* Page Divider */
 .page-divider {
     height: 1px;
     margin-bottom: 30px;
@@ -446,9 +420,6 @@ em {
     transition: background var(--transition-speed) ease;
 }
 
-/* ============================================
-   SECTION BLOCKS (all content sections)
-   ============================================ */
 .section-block {
     padding: 30px 0;
 }
@@ -486,19 +457,14 @@ em {
     transition: border-color var(--transition-speed) ease;
 }
 
-/* Trenner innerhalb einer Spalte: gleiche Luft wie die Hauptsektions-Trenner (46px) */
 .section-divider--spacious {
     margin: 2.875em 0;
 }
 
-/* Trenner zwischen den Spalten — nur in der gestapelten Mobilansicht sichtbar */
 .section-divider--mobile {
     display: none;
 }
 
-/* ============================================
-   COLS — 2-column grid
-   ============================================ */
 .layout-row {
     display: flex;
     gap: 40px;
@@ -510,9 +476,6 @@ em {
     min-width: 0;
 }
 
-/* ============================================
-   ACADEMIC LIST
-   ============================================ */
 .academic-list {
     margin: 0 0 1.5em;
     padding: 0;
@@ -538,7 +501,6 @@ em {
     color: var(--text);
 }
 
-/* Einheitliche Sektionsabstände: letztes Element einer Sektion ohne unteren Abstand */
 .academic-list:last-child,
 .tags-cloud:last-child {
     margin-bottom: 0;
@@ -553,7 +515,6 @@ em {
     transition: color var(--transition-speed) ease;
 }
 
-/* Profilbild */
 .profile-img {
     display: block;
     width: 200px;
@@ -566,7 +527,6 @@ em {
     transition: box-shadow var(--transition-speed) ease;
 }
 
-/* Kurzvorstellung unter dem Profilbild */
 .intro-bio {
     max-width: 680px;
     margin: 0 auto 52px;
@@ -577,9 +537,6 @@ em {
     transition: color var(--transition-speed) ease;
 }
 
-/* ============================================
-   TAG CLOUD
-   ============================================ */
 .tags-cloud {
     display: flex;
     flex-wrap: wrap;
@@ -605,9 +562,6 @@ em {
     color: var(--tag-text-hover);
 }
 
-/* ============================================
-   PUBLICATIONS LIST
-   ============================================ */
 .publication-list {
     margin: 0;
     padding: 0;
@@ -643,7 +597,6 @@ em {
     transition: color var(--transition-speed) ease;
 }
 
-/* Offene Materialien (Daten, Code, Präregistrierung) unter der Zitation */
 .publication-links {
     grid-column: 2;
     margin-top: 0.25em;
@@ -652,7 +605,6 @@ em {
     color: var(--text-muted);
 }
 
-/* Icon links neben der Zitation: öffnet das Lesefenster */
 .paper-open {
     grid-column: 1;
     display: flex;
@@ -678,7 +630,6 @@ em {
     color: var(--link);
 }
 
-/* Icon im Fließtext (hinter dem Titel): nie höher als die Zeile */
 .paper-open--inline {
     position: relative;
     display: inline-flex;
@@ -693,7 +644,6 @@ em {
     height: 1.1em;
 }
 
-/* Größere Tippfläche ohne Einfluss auf die Zeile */
 @media (hover: none) {
     .paper-open--inline::after {
         content: '';
@@ -702,9 +652,6 @@ em {
     }
 }
 
-/* ============================================
-   LESEFENSTER
-   ============================================ */
 .paper-dialog {
     position: fixed;
     inset: auto;
@@ -811,7 +758,6 @@ em {
     overflow: hidden;
 }
 
-/* ----- Lesetext (im Fenster und als eigene Seite) ----- */
 .paper-page {
     max-width: 780px;
     margin: 0 auto;
@@ -1050,7 +996,6 @@ em {
     background: var(--tag-hover-bg);
 }
 
-/* Handy und Tablet: bildschirmfüllend */
 @media (max-width: 750px), (hover: none) {
     .paper-dialog {
         top: 0;
@@ -1073,18 +1018,12 @@ em {
     }
 }
 
-/* ============================================
-   CONTACT
-   ============================================ */
 .contact-detail {
     margin-bottom: 1em;
     color: var(--text-muted);
     transition: color var(--transition-speed) ease;
 }
 
-/* ============================================
-   FOOTER
-   ============================================ */
 #footer {
     margin-top: 30px;
     padding: 40px 0 30px;
@@ -1157,9 +1096,6 @@ em {
     80% { transform: scale(1.1) rotate(-4deg); color: #e0245e; }
 }
 
-/* ============================================
-   LEGAL & UTILITY PAGES (imprint, privacy, 404)
-   ============================================ */
 .legal-content {
     max-width: 700px;
     margin: 0 auto;
@@ -1218,18 +1154,12 @@ em {
     font-size: 0.9em;
 }
 
-/* ============================================
-   RESPONSIVE
-   ============================================ */
-
-/* Startseiten: Kontakt-Link links neben Sprach- und Theme-Knopf halten */
 @media (min-width: 751px) and (max-width: 1450px) {
     .float-controls:has(.lang-float-btn) ~ #canvas .header-right {
         margin-right: 26px;
     }
 }
 
-/* Tablet & Mobile: Stack header & columns, keep compact inline nav visible */
 @media (max-width: 750px) {
     #canvas {
         padding: 10px 35px 0;
@@ -1262,7 +1192,6 @@ em {
         width: 100%;
     }
 
-    /* Spalten-Trenner (Werdegang|Fachgebiete): exakt gleicher Abstand wie über Kompetenzen */
     .section-divider--mobile {
         display: block;
         margin: 1em 0;
@@ -1295,16 +1224,14 @@ em {
     }
 }
 
-/* Name beginnt unterhalb der schwebenden Knöpfe, sonst verdecken sie ihn */
 @media (max-width: 600px) {
     #header {
         padding-top: 52px;
     }
 }
 
-/* Small phones */
 @media (max-width: 480px) {
-    /* Seitenrand kommt schon von #canvas; lange Überschriften brauchen die Breite */
+
     .legal-content {
         padding-right: 0;
         padding-left: 0;
@@ -1369,9 +1296,6 @@ em {
     }
 }
 
-/* ============================================
-   REDUCED MOTION
-   ============================================ */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
@@ -1384,9 +1308,6 @@ em {
     }
 }
 
-/* ============================================
-   PRINT (CV-taugliche Druckausgabe)
-   ============================================ */
 @media print {
     :root,
     [data-theme="dark"] {
